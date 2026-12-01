@@ -1,0 +1,19 @@
+THE ELEPHANT'S FOOT — "Chernobyl Ka Aakhri Raaz"
+Hinglish voiceover script — audio tags in <angle brackets> are expression cues only (do not read them aloud).
+Target runtime: ~85-90 seconds (8 scenes).
+
+1. <whisper> Ye ek patthar nahi hai. <pause> Ye duniya ka sabse khatarnak padarth hai. <slow> Paas khade hone ke sirf paanch minute... aur zindagi khatam.
+
+2. <serious> 26 April, 1986. Chernobyl. Reactor number 4 mein ek late-night safety test chal raha tha. <tension> Test galat hua... aur reactor phat gaya. <pause> Duniya ka sabse bura nuclear accident.
+
+3. <focused> Core ki garmi ne uranium fuel ko pighla diya. <pause> Pighla fuel, concrete aur raakh... ek laava ki tarah mil gaye. <low> Isko naam mila: corium.
+
+4. <curious> Woh laava reactor ke basement mein beh gaya... aur wahan thanda hokar jam gaya. <pause> Safai karmchariyon ko woh haathi ke pair jaisi lagi. <serious> Naam: Elephant's Foot.
+
+5. <serious> Iski radiation? Aath se das hazaar roentgen per hour. <slow> Sirf paanch minute paas rehna... ek insaan ke liye maut ka poora dose.
+
+6. <quiet> Iska ek hi photo hai. <pause> Camera pahiya-gaadi par rakh kar, bahut door se kheecha gaya. <whisper> Ek jhalak... jo aaj tak daraati hai.
+
+7. <serious> 2016 mein, is reactor par ek vishaal steel arch chadha diya gaya. <pause> Lekin Elephant's Foot wahi hai. <slow> Woh sadiyon tak thanda hote rahega... aur khatarnak bhi.
+
+8. <slow> Insaan atom tod kar roshni bana sakta hai. <pause> Par apni banayi hui ye laava... <whisper> woh kabhi poori tarah bahar nahi nikaal payega.

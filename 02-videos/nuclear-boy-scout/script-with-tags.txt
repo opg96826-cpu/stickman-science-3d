@@ -1,0 +1,19 @@
+NUCLEAR BOY SCOUT — "Garage Mein Atom Reactor"
+Hinglish voiceover script — audio tags in <angle brackets> are expression cues only (do not read them aloud).
+Target runtime: ~70 seconds (8 scenes).
+
+1. <whisper> 1994. Michigan ke ek chhote se shed mein, ek 17 saal ka ladka... apna khud ka nuclear reactor bana raha tha. <pause> Na lab, na degree. Sirf jars, foil... aur zidd.
+
+2. <curious> Uska naam David Hahn. Eagle Scout. Chemistry ka deewana. <pause> Har shaam woh ghar ke pichhle shed mein gayab ho jaata.
+
+3. <light> Uska sapna? Scouting ka "Atomic Energy" badge. <pause> <serious> Ek problem: woh badge 1965 mein hi band ho chuka tha.
+
+4. <building> Toh usne shehar ka kachra jama kiya. Smoke detectors se americium. Purani ghadiyon se radium. Lantern mantles se thorium. Batteries se lithium. <pause> Sab... aam dukaanon se.
+
+5. <focused> Shed ke andar, jars aur foil se, usne ek "breeder reactor" banaya. <pause> Uski maa ko laga beta science project kar raha hai. <serious> Sach mein, woh ek radioactive site bana raha tha.
+
+6. <tension> Phir police ne use chori ke shak mein pakda. <pause> Jab shed khola gaya... Geiger counter cheekh utha. <pause> Gali tak radiation normal se kai guna zyada thi.
+
+7. <serious> EPA aur Nuclear Regulatory Commission aa gaye. Poora shed Superfund site ban gaya. <pause> Use tod kar Utah ke radioactive waste dump mein bheja gaya. <pause> Safai ka kharcha: kareeb 60 hazaar dollar.
+
+8. <slow> David ko sirf ek badge chahiye tha. <pause> Usne ek radioactive shed, ek Superfund site... aur apni zindagi kho di. <pause> 2016 mein, 39 saal ki umar mein, woh chala gaya. <whisper> Kuch curiosity... bahut mehngi padti hai.

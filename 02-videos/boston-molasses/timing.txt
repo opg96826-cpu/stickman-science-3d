@@ -1,0 +1,56 @@
+
+=== SCENE 1 @ 0.00s  (audio 9.05s, tokens 19/19) ===
+     0.10-  3.02  1919 mein Boston mein ek tsunami aaya.
+     3.79-  4.54  Paani ka nahi.
+     5.36-  5.79  Gur ka.
+     6.60-  8.99  Chhappan kilometre per ghante ki raftaar se.
+
+=== SCENE 2 @ 9.17s  (audio 15.88s, tokens 32/31) ===
+     9.27- 10.63  Pandrah January.
+    10.63- 13.85  Commercial Street par ek tank khada tha.
+    13.85- 16.87  Pachaas foot uncha, nabbe foot chauda.
+    16.87- 20.86  Andar do dashamlov teen million gallon molasses.
+    20.86- 22.23  Terah hazaar ton.
+    22.23- 24.95  Isi se barood ka alcohol banta tha.
+
+=== SCENE 3 @ 25.17s  (audio 11.30s, tokens 29/29) ===
+    25.26- 26.99  Tank pehle din se rasta tha.
+    27.81- 30.22  Bachche baalti mein tapakta gur le jaate the.
+    31.06- 34.36  Company ne theek karne ke bajaye tank bhoora paint kar diya.
+    35.16- 36.36  Taaki leak na dikhe.
+
+=== SCENE 4 @ 36.58s  (audio 11.64s, tokens 24/24) ===
+    36.68- 38.67  Thand ke baad achanak garmi aayi.
+    39.46- 42.55  Ek din pehle andar nayi garam khep daali gayi thi.
+    43.38- 44.71  Fermentation shuru hui.
+    45.53- 46.23  Pressure badha.
+    47.05- 48.15  Tank karahne laga.
+
+=== SCENE 5 @ 48.34s  (audio 10.82s, tokens 25/25) ===
+    48.44- 49.97  Dopahar saadhe baarah baje.
+    50.79- 53.25  Rivets goliyon ki tarah phut kar bahar nikli.
+    54.08- 55.61  Steel ki deewar phat gayi.
+    56.42- 59.08  Aath meter unchi lehar galiyon mein utar padi.
+
+=== SCENE 6 @ 59.28s  (audio 8.69s, tokens 21/21) ===
+    59.38- 62.12  Gur paani se chaalees percent zyada bhaari hai.
+    62.94- 65.28  Fire station apni neev se khisak gaya.
+    66.09- 67.90  Ek tram patri se uth gayi.
+
+=== SCENE 7 @ 68.10s  (audio 11.75s, tokens 28/28) ===
+    68.19- 70.11  Jo log bach gaye woh phans gaye.
+    70.90- 72.84  Thandi hawa ne gur ko gaadha kar diya.
+    73.65- 75.98  Maut doobne se nahi, phansne se hui.
+    76.79- 77.87  Ikkis log mare.
+    78.69- 79.74  Dedh sau zakhmi.
+
+=== SCENE 8 @ 79.97s  (audio 12.28s, tokens 29/29) ===
+    80.06- 81.68  Investigation mein pata chala.
+    82.48- 84.79  Steel aadhi thi jitni honi chahiye thi.
+    85.63- 89.43  Manganese kam tha, isliye thand mein kanch ki tarah tootti thi.
+    90.26- 92.17  Kabhi paani se test bhi nahi hua.
+
+=== SCENE 9 @ 92.37s  (audio 12.67s, tokens 32/31) ===
+    92.46- 95.35  Company ne anarchists par ilzaam lagaya.
+    95.35- 99.17  Chhe saal baad auditor ne kaha, company laaparwaar thi.
+    99.17-105.04  Aur aaj bhi log kehte hain, garmi ke din Commercial Street se gur ki khushboo aati hai.

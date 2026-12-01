@@ -1,0 +1,657 @@
+[
+ {
+  "text": "1919 mein",
+  "a": 0.095,
+  "b": 1.277
+ },
+ {
+  "text": "Boston mein",
+  "a": 1.277,
+  "b": 1.925
+ },
+ {
+  "text": "ek tsunami",
+  "a": 1.993,
+  "b": 2.675
+ },
+ {
+  "text": "aaya",
+  "a": 2.709,
+  "b": 3.016
+ },
+ {
+  "text": "Paani ka",
+  "a": 3.795,
+  "b": 4.261
+ },
+ {
+  "text": "nahi",
+  "a": 4.261,
+  "b": 4.545
+ },
+ {
+  "text": "Gur ka",
+  "a": 5.364,
+  "b": 5.795
+ },
+ {
+  "text": "Chhappan kilometre",
+  "a": 6.602,
+  "b": 7.568
+ },
+ {
+  "text": "per ghante",
+  "a": 7.568,
+  "b": 8.182
+ },
+ {
+  "text": "ki raftaar",
+  "a": 8.182,
+  "b": 8.739
+ },
+ {
+  "text": "se",
+  "a": 8.739,
+  "b": 8.989
+ },
+ {
+  "text": "Pandrah January",
+  "a": 9.265,
+  "b": 10.629
+ },
+ {
+  "text": "Commercial Street",
+  "a": 10.629,
+  "b": 12.188
+ },
+ {
+  "text": "par ek",
+  "a": 12.188,
+  "b": 12.676
+ },
+ {
+  "text": "tank khada",
+  "a": 12.676,
+  "b": 13.553
+ },
+ {
+  "text": "tha",
+  "a": 13.553,
+  "b": 13.845
+ },
+ {
+  "text": "Pachaas foot",
+  "a": 13.845,
+  "b": 14.917
+ },
+ {
+  "text": "uncha",
+  "a": 14.917,
+  "b": 15.404
+ },
+ {
+  "text": "nabbe foot",
+  "a": 15.404,
+  "b": 16.281
+ },
+ {
+  "text": "chauda",
+  "a": 16.281,
+  "b": 16.866
+ },
+ {
+  "text": "Andar do",
+  "a": 16.866,
+  "b": 17.548
+ },
+ {
+  "text": "dashamlov teen",
+  "a": 17.548,
+  "b": 18.815
+ },
+ {
+  "text": "million gallon",
+  "a": 18.815,
+  "b": 20.082
+ },
+ {
+  "text": "molasses",
+  "a": 20.082,
+  "b": 20.861
+ },
+ {
+  "text": "Terah hazaar",
+  "a": 20.861,
+  "b": 21.933
+ },
+ {
+  "text": "ton",
+  "a": 21.933,
+  "b": 22.225
+ },
+ {
+  "text": "Isi se",
+  "a": 22.225,
+  "b": 22.713
+ },
+ {
+  "text": "barood ka",
+  "a": 22.713,
+  "b": 23.492
+ },
+ {
+  "text": "alcohol banta",
+  "a": 23.492,
+  "b": 24.662
+ },
+ {
+  "text": "tha",
+  "a": 24.662,
+  "b": 24.954
+ },
+ {
+  "text": "Tank pehle",
+  "a": 25.262,
+  "b": 25.944
+ },
+ {
+  "text": "din se",
+  "a": 25.956,
+  "b": 26.342
+ },
+ {
+  "text": "rasta tha",
+  "a": 26.342,
+  "b": 26.99
+ },
+ {
+  "text": "Bachche baalti",
+  "a": 27.815,
+  "b": 28.565
+ },
+ {
+  "text": "mein tapakta",
+  "a": 28.587,
+  "b": 29.269
+ },
+ {
+  "text": "gur le",
+  "a": 29.269,
+  "b": 29.599
+ },
+ {
+  "text": "jaate the",
+  "a": 29.656,
+  "b": 30.224
+ },
+ {
+  "text": "Company ne",
+  "a": 31.065,
+  "b": 31.644
+ },
+ {
+  "text": "theek karne",
+  "a": 31.667,
+  "b": 32.292
+ },
+ {
+  "text": "ke bajaye",
+  "a": 32.292,
+  "b": 32.883
+ },
+ {
+  "text": "tank bhoora",
+  "a": 32.894,
+  "b": 33.599
+ },
+ {
+  "text": "paint kar",
+  "a": 33.599,
+  "b": 34.076
+ },
+ {
+  "text": "diya",
+  "a": 34.076,
+  "b": 34.36
+ },
+ {
+  "text": "Taaki leak",
+  "a": 35.156,
+  "b": 35.758
+ },
+ {
+  "text": "na dikhe",
+  "a": 35.792,
+  "b": 36.36
+ },
+ {
+  "text": "Thand ke",
+  "a": 36.678,
+  "b": 37.144
+ },
+ {
+  "text": "baad achanak",
+  "a": 37.144,
+  "b": 37.974
+ },
+ {
+  "text": "garmi aayi",
+  "a": 37.974,
+  "b": 38.667
+ },
+ {
+  "text": "Ek din",
+  "a": 39.458,
+  "b": 39.913
+ },
+ {
+  "text": "pehle andar",
+  "a": 39.947,
+  "b": 40.719
+ },
+ {
+  "text": "nayi garam",
+  "a": 40.719,
+  "b": 41.299
+ },
+ {
+  "text": "khep daali",
+  "a": 41.322,
+  "b": 41.958
+ },
+ {
+  "text": "gayi thi",
+  "a": 41.969,
+  "b": 42.549
+ },
+ {
+  "text": "Fermentation shuru",
+  "a": 43.378,
+  "b": 44.401
+ },
+ {
+  "text": "hui",
+  "a": 44.401,
+  "b": 44.708
+ },
+ {
+  "text": "Pressure badha",
+  "a": 45.526,
+  "b": 46.231
+ },
+ {
+  "text": "Tank karahne",
+  "a": 47.049,
+  "b": 47.799
+ },
+ {
+  "text": "laga",
+  "a": 47.799,
+  "b": 48.151
+ },
+ {
+  "text": "Dopahar saadhe",
+  "a": 48.439,
+  "b": 49.28
+ },
+ {
+  "text": "baarah baje",
+  "a": 49.292,
+  "b": 49.974
+ },
+ {
+  "text": "Rivets goliyon",
+  "a": 50.787,
+  "b": 51.583
+ },
+ {
+  "text": "ki tarah",
+  "a": 51.583,
+  "b": 52.026
+ },
+ {
+  "text": "phut kar",
+  "a": 52.026,
+  "b": 52.492
+ },
+ {
+  "text": "bahar nikli",
+  "a": 52.492,
+  "b": 53.253
+ },
+ {
+  "text": "Steel ki",
+  "a": 54.083,
+  "b": 54.571
+ },
+ {
+  "text": "deewar phat",
+  "a": 54.583,
+  "b": 55.242
+ },
+ {
+  "text": "gayi",
+  "a": 55.264,
+  "b": 55.605
+ },
+ {
+  "text": "Aath meter",
+  "a": 56.424,
+  "b": 57.094
+ },
+ {
+  "text": "unchi lehar",
+  "a": 57.174,
+  "b": 57.776
+ },
+ {
+  "text": "galiyon mein",
+  "a": 57.787,
+  "b": 58.378
+ },
+ {
+  "text": "utar padi",
+  "a": 58.458,
+  "b": 59.083
+ },
+ {
+  "text": "Gur paani",
+  "a": 59.38,
+  "b": 59.96
+ },
+ {
+  "text": "se chaalees",
+  "a": 59.96,
+  "b": 60.63
+ },
+ {
+  "text": "percent zyada",
+  "a": 60.63,
+  "b": 61.505
+ },
+ {
+  "text": "bhaari hai",
+  "a": 61.505,
+  "b": 62.119
+ },
+ {
+  "text": "Fire station",
+  "a": 62.944,
+  "b": 63.796
+ },
+ {
+  "text": "apni neev",
+  "a": 63.83,
+  "b": 64.467
+ },
+ {
+  "text": "se khisak",
+  "a": 64.467,
+  "b": 65.001
+ },
+ {
+  "text": "gaya",
+  "a": 65.001,
+  "b": 65.285
+ },
+ {
+  "text": "Ek tram",
+  "a": 66.092,
+  "b": 66.66
+ },
+ {
+  "text": "patri se",
+  "a": 66.66,
+  "b": 67.217
+ },
+ {
+  "text": "uth gayi",
+  "a": 67.285,
+  "b": 67.899
+ },
+ {
+  "text": "Jo log",
+  "a": 68.192,
+  "b": 68.704
+ },
+ {
+  "text": "bach gaye",
+  "a": 68.704,
+  "b": 69.295
+ },
+ {
+  "text": "woh phans",
+  "a": 69.295,
+  "b": 69.863
+ },
+ {
+  "text": "gaye",
+  "a": 69.863,
+  "b": 70.113
+ },
+ {
+  "text": "Thandi hawa",
+  "a": 70.904,
+  "b": 71.517
+ },
+ {
+  "text": "ne gur",
+  "a": 71.517,
+  "b": 71.87
+ },
+ {
+  "text": "ko gaadha",
+  "a": 71.904,
+  "b": 72.336
+ },
+ {
+  "text": "kar diya",
+  "a": 72.347,
+  "b": 72.836
+ },
+ {
+  "text": "Maut doobne",
+  "a": 73.654,
+  "b": 74.347
+ },
+ {
+  "text": "se nahi",
+  "a": 74.347,
+  "b": 74.881
+ },
+ {
+  "text": "phansne se",
+  "a": 75.086,
+  "b": 75.688
+ },
+ {
+  "text": "hui",
+  "a": 75.688,
+  "b": 75.983
+ },
+ {
+  "text": "Ikkis log",
+  "a": 76.79,
+  "b": 77.506
+ },
+ {
+  "text": "mare",
+  "a": 77.506,
+  "b": 77.87
+ },
+ {
+  "text": "Dedh sau",
+  "a": 78.688,
+  "b": 79.279
+ },
+ {
+  "text": "zakhmi",
+  "a": 79.279,
+  "b": 79.745
+ },
+ {
+  "text": "Investigation mein",
+  "a": 80.063,
+  "b": 81.018
+ },
+ {
+  "text": "pata chala",
+  "a": 81.018,
+  "b": 81.677
+ },
+ {
+  "text": "Steel aadhi",
+  "a": 82.479,
+  "b": 83.184
+ },
+ {
+  "text": "thi jitni",
+  "a": 83.184,
+  "b": 83.763
+ },
+ {
+  "text": "honi chahiye",
+  "a": 83.763,
+  "b": 84.502
+ },
+ {
+  "text": "thi",
+  "a": 84.502,
+  "b": 84.786
+ },
+ {
+  "text": "Manganese kam",
+  "a": 85.627,
+  "b": 86.423
+ },
+ {
+  "text": "tha",
+  "a": 86.423,
+  "b": 86.695
+ },
+ {
+  "text": "isliye thand",
+  "a": 86.991,
+  "b": 87.741
+ },
+ {
+  "text": "mein kanch",
+  "a": 87.798,
+  "b": 88.275
+ },
+ {
+  "text": "ki tarah",
+  "a": 88.286,
+  "b": 88.718
+ },
+ {
+  "text": "tootti thi",
+  "a": 88.752,
+  "b": 89.434
+ },
+ {
+  "text": "Kabhi paani",
+  "a": 90.263,
+  "b": 90.9
+ },
+ {
+  "text": "se test",
+  "a": 90.9,
+  "b": 91.4
+ },
+ {
+  "text": "bhi nahi",
+  "a": 91.411,
+  "b": 91.866
+ },
+ {
+  "text": "hua",
+  "a": 91.866,
+  "b": 92.173
+ },
+ {
+  "text": "Company ne",
+  "a": 92.461,
+  "b": 93.226
+ },
+ {
+  "text": "anarchists par",
+  "a": 93.226,
+  "b": 94.33
+ },
+ {
+  "text": "ilzaam lagaya",
+  "a": 94.33,
+  "b": 95.35
+ },
+ {
+  "text": "Chhe saal",
+  "a": 95.35,
+  "b": 96.03
+ },
+ {
+  "text": "baad auditor",
+  "a": 96.03,
+  "b": 96.964
+ },
+ {
+  "text": "ne kaha",
+  "a": 96.964,
+  "b": 97.474
+ },
+ {
+  "text": "company laaparwaar",
+  "a": 97.474,
+  "b": 98.918
+ },
+ {
+  "text": "thi",
+  "a": 98.918,
+  "b": 99.173
+ },
+ {
+  "text": "Aur aaj",
+  "a": 99.173,
+  "b": 99.683
+ },
+ {
+  "text": "bhi log",
+  "a": 99.683,
+  "b": 100.193
+ },
+ {
+  "text": "kehte hain",
+  "a": 100.193,
+  "b": 100.958
+ },
+ {
+  "text": "garmi ke",
+  "a": 100.958,
+  "b": 101.552
+ },
+ {
+  "text": "din Commercial",
+  "a": 101.552,
+  "b": 102.657
+ },
+ {
+  "text": "Street se",
+  "a": 102.657,
+  "b": 103.337
+ },
+ {
+  "text": "gur ki",
+  "a": 103.337,
+  "b": 103.762
+ },
+ {
+  "text": "khushboo aati",
+  "a": 103.762,
+  "b": 104.781
+ },
+ {
+  "text": "hai",
+  "a": 104.781,
+  "b": 105.036
+ }
+]

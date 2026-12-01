@@ -1,0 +1,19 @@
+CARRINGTON EVENT — "Aasmaan Jo Jal Utha" (The Sky That Caught Fire)
+Hinglish voiceover script — audio tags in <angle brackets> are expression cues only (do not read them aloud).
+Target runtime: ~110-120 seconds (8 scenes).
+
+1. <low> 1 September, 1859. Raat ke ek baje. <pause> America ke aasmaan mein achanak itni roshni phaili ki log samajhe suraj nikal aaya. <whisper> Koi aag nahi. Sirf aasmaan... jo jal raha tha.
+
+2. <calm> Usi din England mein Richard Carrington apni observatory mein suraj ka sketch bana raha tha. <focused> Achanak satah par do chamakte tilke ubhre. Sirf kuch minute. <serious> Kuch bahut bada hone wala tha.
+
+3. <focused> Suraj ek vishaal magnetic ball hai. Aur us tilke ke saath ek storm nikal chuka tha. <tension> Charged particles ka badal... millions of kilometres per hour ki speed se Earth ki taraf.
+
+4. <tension> Sirf 17 ghante baad woh storm Earth se takraya. <serious> Magnetic field ghanti ki tarah baj utha. Compass pagal ho gaye. Telegraph ki taarein chamakne lagi.
+
+5. <wonder> Us raat aurora duniya ke har kone mein dikha. Cuba. Hawaii. Colombia. <slow> America mein log aadhi raat newspaper padh rahe the — aurora ki roshni mein. <low> Aasmaan aag jaisa... par thanda.
+
+6. <serious> Operators ko current ke jhatke lagne lage. Kaagaz jalne laga. <focused> Aur kuch machines bina battery ke message bhej rahi thi. <low> Jaise suraj khud taar bhej raha ho.
+
+7. <serious> Us waqt nuksan kam tha, kyunki duniya bijli par itni depend nahi thi. <tension> Aaj wahi storm aaye... satellites, GPS, power grid, internet — sab tham sakta hai. Arabon ka nuksan.
+
+8. <slow> Carrington Event. 1859. <pause> Ek warning... jise humne ignore kar diya. <serious> Suraj dobara aisa kar sakta hai. <whisper> Sawal yeh nahi ki hoga ya nahi. Sawal yeh hai... kab.

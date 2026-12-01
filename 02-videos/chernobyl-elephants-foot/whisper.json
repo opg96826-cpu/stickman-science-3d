@@ -1,0 +1,2420 @@
+{
+  "language": "en",
+  "duration": 82.68,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.02,
+      "text": " Ye ek pathar nahi hai. Ye duniya ka sbse khatarnak padarth hai. Paas khade honeke sirf paanch minute aur zindagi khatam.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.12,
+          "word": " Ye",
+          "probability": 0.00023888835858087987
+        },
+        {
+          "start": 0.12,
+          "end": 0.34,
+          "word": " ek",
+          "probability": 0.020802728831768036
+        },
+        {
+          "start": 0.34,
+          "end": 0.78,
+          "word": " pathar",
+          "probability": 0.8148820698261261
+        },
+        {
+          "start": 0.78,
+          "end": 1.06,
+          "word": " nahi",
+          "probability": 0.9355474710464478
+        },
+        {
+          "start": 1.06,
+          "end": 1.2,
+          "word": " hai.",
+          "probability": 0.5922579169273376
+        },
+        {
+          "start": 2.08,
+          "end": 2.14,
+          "word": " Ye",
+          "probability": 0.9343026280403137
+        },
+        {
+          "start": 2.14,
+          "end": 2.58,
+          "word": " duniya",
+          "probability": 0.9199078679084778
+        },
+        {
+          "start": 2.58,
+          "end": 2.72,
+          "word": " ka",
+          "probability": 0.9766538739204407
+        },
+        {
+          "start": 2.72,
+          "end": 3.3,
+          "word": " sbse",
+          "probability": 0.556516190369924
+        },
+        {
+          "start": 3.3,
+          "end": 3.9,
+          "word": " khatarnak",
+          "probability": 0.8417783677577972
+        },
+        {
+          "start": 3.9,
+          "end": 4.34,
+          "word": " padarth",
+          "probability": 0.7198821306228638
+        },
+        {
+          "start": 4.34,
+          "end": 4.52,
+          "word": " hai.",
+          "probability": 0.9005501866340637
+        },
+        {
+          "start": 5.54,
+          "end": 5.82,
+          "word": " Paas",
+          "probability": 0.7541447579860687
+        },
+        {
+          "start": 5.82,
+          "end": 6.04,
+          "word": " khade",
+          "probability": 0.43105873465538025
+        },
+        {
+          "start": 6.04,
+          "end": 6.38,
+          "word": " honeke",
+          "probability": 0.4373844961325328
+        },
+        {
+          "start": 6.38,
+          "end": 6.68,
+          "word": " sirf",
+          "probability": 0.5774742364883423
+        },
+        {
+          "start": 6.68,
+          "end": 7.0,
+          "word": " paanch",
+          "probability": 0.7866396903991699
+        },
+        {
+          "start": 7.0,
+          "end": 7.2,
+          "word": " minute",
+          "probability": 0.4164465665817261
+        },
+        {
+          "start": 7.2,
+          "end": 8.3,
+          "word": " aur",
+          "probability": 0.714887261390686
+        },
+        {
+          "start": 8.3,
+          "end": 8.66,
+          "word": " zindagi",
+          "probability": 0.9301782449086508
+        },
+        {
+          "start": 8.66,
+          "end": 9.02,
+          "word": " khatam.",
+          "probability": 0.9612605969111124
+        }
+      ]
+    },
+    {
+      "start": 10.4,
+      "end": 21.04,
+      "text": " 26 april 1986, Chernobyl. Reactor nr. 4 mein ek late night safety test chal raha tha. Test ghalat hua, aur reactor pat kaya.",
+      "words": [
+        {
+          "start": 10.4,
+          "end": 10.74,
+          "word": " 26",
+          "probability": 0.9214817881584167
+        },
+        {
+          "start": 10.74,
+          "end": 11.26,
+          "word": " april",
+          "probability": 0.523318774998188
+        },
+        {
+          "start": 11.26,
+          "end": 11.96,
+          "word": " 1986,",
+          "probability": 0.6211584806442261
+        },
+        {
+          "start": 12.98,
+          "end": 13.52,
+          "word": " Chernobyl.",
+          "probability": 0.9878708124160767
+        },
+        {
+          "start": 14.44,
+          "end": 14.84,
+          "word": " Reactor",
+          "probability": 0.9122804701328278
+        },
+        {
+          "start": 14.84,
+          "end": 15.16,
+          "word": " nr.",
+          "probability": 0.21509438566863537
+        },
+        {
+          "start": 15.16,
+          "end": 15.42,
+          "word": " 4",
+          "probability": 0.9037624001502991
+        },
+        {
+          "start": 15.42,
+          "end": 15.58,
+          "word": " mein",
+          "probability": 0.529930591583252
+        },
+        {
+          "start": 15.58,
+          "end": 15.7,
+          "word": " ek",
+          "probability": 0.9292524456977844
+        },
+        {
+          "start": 15.7,
+          "end": 15.94,
+          "word": " late",
+          "probability": 0.9627451300621033
+        },
+        {
+          "start": 15.94,
+          "end": 16.16,
+          "word": " night",
+          "probability": 0.8283432722091675
+        },
+        {
+          "start": 16.16,
+          "end": 16.44,
+          "word": " safety",
+          "probability": 0.9926949739456177
+        },
+        {
+          "start": 16.44,
+          "end": 16.8,
+          "word": " test",
+          "probability": 0.9415730237960815
+        },
+        {
+          "start": 16.8,
+          "end": 17.0,
+          "word": " chal",
+          "probability": 0.9504400491714478
+        },
+        {
+          "start": 17.0,
+          "end": 17.18,
+          "word": " raha",
+          "probability": 0.8482178151607513
+        },
+        {
+          "start": 17.18,
+          "end": 17.32,
+          "word": " tha.",
+          "probability": 0.9555361866950989
+        },
+        {
+          "start": 18.38,
+          "end": 18.7,
+          "word": " Test",
+          "probability": 0.9419368505477905
+        },
+        {
+          "start": 18.7,
+          "end": 19.08,
+          "word": " ghalat",
+          "probability": 0.6402815183003744
+        },
+        {
+          "start": 19.08,
+          "end": 19.32,
+          "word": " hua,",
+          "probability": 0.7704386115074158
+        },
+        {
+          "start": 19.9,
+          "end": 20.32,
+          "word": " aur",
+          "probability": 0.9841042757034302
+        },
+        {
+          "start": 20.32,
+          "end": 20.56,
+          "word": " reactor",
+          "probability": 0.959193766117096
+        },
+        {
+          "start": 20.56,
+          "end": 20.8,
+          "word": " pat",
+          "probability": 0.5841837525367737
+        },
+        {
+          "start": 20.8,
+          "end": 21.04,
+          "word": " kaya.",
+          "probability": 0.20864402502775192
+        }
+      ]
+    },
+    {
+      "start": 22.08,
+      "end": 27.3,
+      "text": " Duniya ka sbse bura nuclear accident. Kaur ki garmi ne uranium fuel ko pighla diya.",
+      "words": [
+        {
+          "start": 22.08,
+          "end": 22.4,
+          "word": " Duniya",
+          "probability": 0.9399535953998566
+        },
+        {
+          "start": 22.4,
+          "end": 22.52,
+          "word": " ka",
+          "probability": 0.992351233959198
+        },
+        {
+          "start": 22.52,
+          "end": 23.1,
+          "word": " sbse",
+          "probability": 0.9759494463602701
+        },
+        {
+          "start": 23.1,
+          "end": 23.34,
+          "word": " bura",
+          "probability": 0.6495333313941956
+        },
+        {
+          "start": 23.34,
+          "end": 23.6,
+          "word": " nuclear",
+          "probability": 0.9822731614112854
+        },
+        {
+          "start": 23.6,
+          "end": 24.1,
+          "word": " accident.",
+          "probability": 0.9953805208206177
+        },
+        {
+          "start": 24.96,
+          "end": 25.32,
+          "word": " Kaur",
+          "probability": 0.36010805889964104
+        },
+        {
+          "start": 25.32,
+          "end": 25.46,
+          "word": " ki",
+          "probability": 0.9150492548942566
+        },
+        {
+          "start": 25.46,
+          "end": 25.8,
+          "word": " garmi",
+          "probability": 0.7062368094921112
+        },
+        {
+          "start": 25.8,
+          "end": 25.92,
+          "word": " ne",
+          "probability": 0.5607506632804871
+        },
+        {
+          "start": 25.92,
+          "end": 26.24,
+          "word": " uranium",
+          "probability": 0.8814088106155396
+        },
+        {
+          "start": 26.24,
+          "end": 26.58,
+          "word": " fuel",
+          "probability": 0.9892503023147583
+        },
+        {
+          "start": 26.58,
+          "end": 26.76,
+          "word": " ko",
+          "probability": 0.969266951084137
+        },
+        {
+          "start": 26.76,
+          "end": 27.06,
+          "word": " pighla",
+          "probability": 0.5862303326527277
+        },
+        {
+          "start": 27.06,
+          "end": 27.3,
+          "word": " diya.",
+          "probability": 0.5641274005174637
+        }
+      ]
+    },
+    {
+      "start": 27.939999999999998,
+      "end": 35.08,
+      "text": " Pighla fuel, concrete aur rak. Ek laava ki tara mil gaye. Isko naam mila, corium.",
+      "words": [
+        {
+          "start": 27.939999999999998,
+          "end": 28.5,
+          "word": " Pighla",
+          "probability": 0.31572403758764267
+        },
+        {
+          "start": 28.5,
+          "end": 28.82,
+          "word": " fuel,",
+          "probability": 0.5376184582710266
+        },
+        {
+          "start": 29.24,
+          "end": 29.76,
+          "word": " concrete",
+          "probability": 0.9868369102478027
+        },
+        {
+          "start": 29.76,
+          "end": 30.18,
+          "word": " aur",
+          "probability": 0.00018672125588636845
+        },
+        {
+          "start": 30.18,
+          "end": 30.48,
+          "word": " rak.",
+          "probability": 0.3326731026172638
+        },
+        {
+          "start": 31.3,
+          "end": 31.44,
+          "word": " Ek",
+          "probability": 0.3312566578388214
+        },
+        {
+          "start": 31.44,
+          "end": 31.74,
+          "word": " laava",
+          "probability": 0.08496376918628812
+        },
+        {
+          "start": 31.74,
+          "end": 31.88,
+          "word": " ki",
+          "probability": 0.5203149318695068
+        },
+        {
+          "start": 31.88,
+          "end": 32.02,
+          "word": " tara",
+          "probability": 0.5067447423934937
+        },
+        {
+          "start": 32.02,
+          "end": 32.18,
+          "word": " mil",
+          "probability": 0.8390063047409058
+        },
+        {
+          "start": 32.18,
+          "end": 33.24,
+          "word": " gaye.",
+          "probability": 0.5902863293886185
+        },
+        {
+          "start": 33.26,
+          "end": 33.5,
+          "word": " Isko",
+          "probability": 0.6208060383796692
+        },
+        {
+          "start": 33.5,
+          "end": 33.78,
+          "word": " naam",
+          "probability": 0.9725668132305145
+        },
+        {
+          "start": 33.78,
+          "end": 34.02,
+          "word": " mila,",
+          "probability": 0.9175046980381012
+        },
+        {
+          "start": 34.6,
+          "end": 35.08,
+          "word": " corium.",
+          "probability": 0.3988904729485512
+        }
+      ]
+    },
+    {
+      "start": 36.18,
+      "end": 40.34,
+      "text": " Woh laava reactor ke basement me bahh gaya. Aur waha thanda hokar cham gaya.",
+      "words": [
+        {
+          "start": 36.18,
+          "end": 36.28,
+          "word": " Woh",
+          "probability": 0.2753618722781539
+        },
+        {
+          "start": 36.28,
+          "end": 36.58,
+          "word": " laava",
+          "probability": 0.8027012944221497
+        },
+        {
+          "start": 36.58,
+          "end": 37.04,
+          "word": " reactor",
+          "probability": 0.5994049310684204
+        },
+        {
+          "start": 37.04,
+          "end": 37.2,
+          "word": " ke",
+          "probability": 0.7942319512367249
+        },
+        {
+          "start": 37.2,
+          "end": 37.48,
+          "word": " basement",
+          "probability": 0.5189743041992188
+        },
+        {
+          "start": 37.48,
+          "end": 37.7,
+          "word": " me",
+          "probability": 0.7348840832710266
+        },
+        {
+          "start": 37.7,
+          "end": 37.88,
+          "word": " bahh",
+          "probability": 0.23793115094304085
+        },
+        {
+          "start": 37.88,
+          "end": 38.02,
+          "word": " gaya.",
+          "probability": 0.8157196044921875
+        },
+        {
+          "start": 38.9,
+          "end": 39.0,
+          "word": " Aur",
+          "probability": 0.9240238070487976
+        },
+        {
+          "start": 39.0,
+          "end": 39.18,
+          "word": " waha",
+          "probability": 0.4170910194516182
+        },
+        {
+          "start": 39.18,
+          "end": 39.56,
+          "word": " thanda",
+          "probability": 0.8138055801391602
+        },
+        {
+          "start": 39.56,
+          "end": 39.94,
+          "word": " hokar",
+          "probability": 0.5456801727414131
+        },
+        {
+          "start": 39.94,
+          "end": 40.12,
+          "word": " cham",
+          "probability": 0.350655660033226
+        },
+        {
+          "start": 40.12,
+          "end": 40.34,
+          "word": " gaya.",
+          "probability": 0.9691430330276489
+        }
+      ]
+    },
+    {
+      "start": 41.3,
+      "end": 46.14,
+      "text": " Safai karmchar yon ko woh haathi ke pair jasi lagi. Naam Elephant's Foot.",
+      "words": [
+        {
+          "start": 41.3,
+          "end": 41.6,
+          "word": " Safai",
+          "probability": 0.6543506383895874
+        },
+        {
+          "start": 41.6,
+          "end": 41.96,
+          "word": " karmchar",
+          "probability": 0.4980771044890086
+        },
+        {
+          "start": 41.96,
+          "end": 42.12,
+          "word": " yon",
+          "probability": 0.5162291675806046
+        },
+        {
+          "start": 42.12,
+          "end": 42.26,
+          "word": " ko",
+          "probability": 0.3268563449382782
+        },
+        {
+          "start": 42.26,
+          "end": 42.38,
+          "word": " woh",
+          "probability": 0.2809978127479553
+        },
+        {
+          "start": 42.38,
+          "end": 42.74,
+          "word": " haathi",
+          "probability": 0.5031803846359253
+        },
+        {
+          "start": 42.74,
+          "end": 42.9,
+          "word": " ke",
+          "probability": 0.9898264408111572
+        },
+        {
+          "start": 42.9,
+          "end": 43.18,
+          "word": " pair",
+          "probability": 0.40157976746559143
+        },
+        {
+          "start": 43.18,
+          "end": 43.42,
+          "word": " jasi",
+          "probability": 0.5862579196691513
+        },
+        {
+          "start": 43.42,
+          "end": 43.72,
+          "word": " lagi.",
+          "probability": 0.8746203482151031
+        },
+        {
+          "start": 44.4,
+          "end": 44.8,
+          "word": " Naam",
+          "probability": 0.87095507979393
+        },
+        {
+          "start": 44.8,
+          "end": 46.04,
+          "word": " Elephant's",
+          "probability": 0.7063992321491241
+        },
+        {
+          "start": 46.04,
+          "end": 46.14,
+          "word": " Foot.",
+          "probability": 0.5848311185836792
+        }
+      ]
+    },
+    {
+      "start": 47.4,
+      "end": 50.86,
+      "text": " Iski radiation, 8-10,000 roh inchon per hour.",
+      "words": [
+        {
+          "start": 47.4,
+          "end": 47.66,
+          "word": " Iski",
+          "probability": 0.8361427187919617
+        },
+        {
+          "start": 47.66,
+          "end": 48.08,
+          "word": " radiation,",
+          "probability": 0.7887221574783325
+        },
+        {
+          "start": 48.94,
+          "end": 49.26,
+          "word": " 8",
+          "probability": 0.7858452200889587
+        },
+        {
+          "start": 49.26,
+          "end": 49.46,
+          "word": "-10",
+          "probability": 0.6244666129350662
+        },
+        {
+          "start": 49.46,
+          "end": 50.04,
+          "word": ",000",
+          "probability": 0.8059117496013641
+        },
+        {
+          "start": 50.04,
+          "end": 50.28,
+          "word": " roh",
+          "probability": 0.20069830119609833
+        },
+        {
+          "start": 50.28,
+          "end": 50.5,
+          "word": " inchon",
+          "probability": 0.741087019443512
+        },
+        {
+          "start": 50.5,
+          "end": 50.66,
+          "word": " per",
+          "probability": 0.48401108384132385
+        },
+        {
+          "start": 50.66,
+          "end": 50.86,
+          "word": " hour.",
+          "probability": 0.9840978980064392
+        }
+      ]
+    },
+    {
+      "start": 51.8,
+      "end": 55.64,
+      "text": " Sirf paanch minute paas rahena. Ek insaan ke liye moth ka poora toes.",
+      "words": [
+        {
+          "start": 51.8,
+          "end": 52.0,
+          "word": " Sirf",
+          "probability": 0.612005278468132
+        },
+        {
+          "start": 52.0,
+          "end": 52.3,
+          "word": " paanch",
+          "probability": 0.5343440175056458
+        },
+        {
+          "start": 52.3,
+          "end": 52.42,
+          "word": " minute",
+          "probability": 0.21261057257652283
+        },
+        {
+          "start": 52.42,
+          "end": 52.74,
+          "word": " paas",
+          "probability": 0.6119608283042908
+        },
+        {
+          "start": 52.74,
+          "end": 52.98,
+          "word": " rahena.",
+          "probability": 0.4944957494735718
+        },
+        {
+          "start": 53.84,
+          "end": 53.94,
+          "word": " Ek",
+          "probability": 0.919486939907074
+        },
+        {
+          "start": 53.94,
+          "end": 54.3,
+          "word": " insaan",
+          "probability": 0.7068241238594055
+        },
+        {
+          "start": 54.3,
+          "end": 54.44,
+          "word": " ke",
+          "probability": 0.8794317841529846
+        },
+        {
+          "start": 54.44,
+          "end": 54.58,
+          "word": " liye",
+          "probability": 0.8848647177219391
+        },
+        {
+          "start": 54.58,
+          "end": 54.88,
+          "word": " moth",
+          "probability": 0.6741910129785538
+        },
+        {
+          "start": 54.88,
+          "end": 55.0,
+          "word": " ka",
+          "probability": 0.7139098644256592
+        },
+        {
+          "start": 55.0,
+          "end": 55.42,
+          "word": " poora",
+          "probability": 0.6956827044487
+        },
+        {
+          "start": 55.42,
+          "end": 55.64,
+          "word": " toes.",
+          "probability": 0.3378792405128479
+        }
+      ]
+    },
+    {
+      "start": 56.459999999999994,
+      "end": 60.78,
+      "text": " Iska ek hi foto hai. Kamrapahiya gadi par rakkar poot door se khi ja gaya.",
+      "words": [
+        {
+          "start": 56.459999999999994,
+          "end": 56.98,
+          "word": " Iska",
+          "probability": 0.0017683223995845765
+        },
+        {
+          "start": 56.98,
+          "end": 57.12,
+          "word": " ek",
+          "probability": 0.6556814312934875
+        },
+        {
+          "start": 57.12,
+          "end": 57.22,
+          "word": " hi",
+          "probability": 0.19285686314105988
+        },
+        {
+          "start": 57.22,
+          "end": 57.42,
+          "word": " foto",
+          "probability": 0.6294535994529724
+        },
+        {
+          "start": 57.42,
+          "end": 57.62,
+          "word": " hai.",
+          "probability": 0.5421761274337769
+        },
+        {
+          "start": 58.54,
+          "end": 59.06,
+          "word": " Kamrapahiya",
+          "probability": 0.3541724160313606
+        },
+        {
+          "start": 59.06,
+          "end": 59.26,
+          "word": " gadi",
+          "probability": 0.8457961678504944
+        },
+        {
+          "start": 59.26,
+          "end": 59.4,
+          "word": " par",
+          "probability": 0.8013688325881958
+        },
+        {
+          "start": 59.4,
+          "end": 59.68,
+          "word": " rakkar",
+          "probability": 0.8224804103374481
+        },
+        {
+          "start": 59.68,
+          "end": 60.0,
+          "word": " poot",
+          "probability": 0.5166642367839813
+        },
+        {
+          "start": 60.0,
+          "end": 60.28,
+          "word": " door",
+          "probability": 0.6672138124704361
+        },
+        {
+          "start": 60.28,
+          "end": 60.38,
+          "word": " se",
+          "probability": 0.779294490814209
+        },
+        {
+          "start": 60.38,
+          "end": 60.52,
+          "word": " khi",
+          "probability": 0.5065887719392776
+        },
+        {
+          "start": 60.52,
+          "end": 60.64,
+          "word": " ja",
+          "probability": 0.5632341504096985
+        },
+        {
+          "start": 60.64,
+          "end": 60.78,
+          "word": " gaya.",
+          "probability": 0.6395085006952286
+        }
+      ]
+    },
+    {
+      "start": 61.68,
+      "end": 69.0,
+      "text": " Ek jhalak jo aaj tak taraati hai. 2016 me iss reactor par ek vishal steel arch chadha diya gaya.",
+      "words": [
+        {
+          "start": 61.68,
+          "end": 61.92,
+          "word": " Ek",
+          "probability": 0.45421624183654785
+        },
+        {
+          "start": 61.92,
+          "end": 62.34,
+          "word": " jhalak",
+          "probability": 0.8177284995714823
+        },
+        {
+          "start": 62.34,
+          "end": 63.3,
+          "word": " jo",
+          "probability": 0.6022531986236572
+        },
+        {
+          "start": 63.3,
+          "end": 63.56,
+          "word": " aaj",
+          "probability": 0.8207874298095703
+        },
+        {
+          "start": 63.56,
+          "end": 63.68,
+          "word": " tak",
+          "probability": 0.33405420184135437
+        },
+        {
+          "start": 63.68,
+          "end": 64.04,
+          "word": " taraati",
+          "probability": 0.4662913183371226
+        },
+        {
+          "start": 64.04,
+          "end": 64.2,
+          "word": " hai.",
+          "probability": 0.7054142355918884
+        },
+        {
+          "start": 65.1,
+          "end": 65.5,
+          "word": " 2016",
+          "probability": 0.845086395740509
+        },
+        {
+          "start": 65.5,
+          "end": 66.06,
+          "word": " me",
+          "probability": 0.3157704472541809
+        },
+        {
+          "start": 66.06,
+          "end": 66.26,
+          "word": " iss",
+          "probability": 0.41497090458869934
+        },
+        {
+          "start": 66.26,
+          "end": 66.56,
+          "word": " reactor",
+          "probability": 0.8573770523071289
+        },
+        {
+          "start": 66.56,
+          "end": 66.78,
+          "word": " par",
+          "probability": 0.8154051899909973
+        },
+        {
+          "start": 66.78,
+          "end": 66.92,
+          "word": " ek",
+          "probability": 0.9177933931350708
+        },
+        {
+          "start": 66.92,
+          "end": 67.34,
+          "word": " vishal",
+          "probability": 0.6589043140411377
+        },
+        {
+          "start": 67.34,
+          "end": 67.78,
+          "word": " steel",
+          "probability": 0.7295054793357849
+        },
+        {
+          "start": 67.78,
+          "end": 68.24,
+          "word": " arch",
+          "probability": 0.8803446888923645
+        },
+        {
+          "start": 68.24,
+          "end": 68.62,
+          "word": " chadha",
+          "probability": 0.7150881489117941
+        },
+        {
+          "start": 68.62,
+          "end": 68.84,
+          "word": " diya",
+          "probability": 0.8229771554470062
+        },
+        {
+          "start": 68.84,
+          "end": 69.0,
+          "word": " gaya.",
+          "probability": 0.9664588272571564
+        }
+      ]
+    },
+    {
+      "start": 69.48,
+      "end": 74.58,
+      "text": " Lekin Elephant's Foot woh hi hai. Woh sadi ho tak thanda hote rahega. Aur khatarnak pe.",
+      "words": [
+        {
+          "start": 69.48,
+          "end": 69.78,
+          "word": " Lekin",
+          "probability": 0.6131698985894521
+        },
+        {
+          "start": 69.78,
+          "end": 70.28,
+          "word": " Elephant's",
+          "probability": 0.5204747232298056
+        },
+        {
+          "start": 70.28,
+          "end": 70.38,
+          "word": " Foot",
+          "probability": 0.4382517337799072
+        },
+        {
+          "start": 70.38,
+          "end": 70.54,
+          "word": " woh",
+          "probability": 0.29670313000679016
+        },
+        {
+          "start": 70.54,
+          "end": 70.66,
+          "word": " hi",
+          "probability": 0.3842630982398987
+        },
+        {
+          "start": 70.66,
+          "end": 70.76,
+          "word": " hai.",
+          "probability": 0.7483689188957214
+        },
+        {
+          "start": 71.52,
+          "end": 71.66,
+          "word": " Woh",
+          "probability": 0.340265030041337
+        },
+        {
+          "start": 71.66,
+          "end": 71.98,
+          "word": " sadi",
+          "probability": 0.4776446223258972
+        },
+        {
+          "start": 71.98,
+          "end": 72.08,
+          "word": " ho",
+          "probability": 0.339973121881485
+        },
+        {
+          "start": 72.08,
+          "end": 72.22,
+          "word": " tak",
+          "probability": 0.7778591513633728
+        },
+        {
+          "start": 72.22,
+          "end": 72.54,
+          "word": " thanda",
+          "probability": 0.844681054353714
+        },
+        {
+          "start": 72.54,
+          "end": 72.78,
+          "word": " hote",
+          "probability": 0.585161842405796
+        },
+        {
+          "start": 72.78,
+          "end": 73.08,
+          "word": " rahega.",
+          "probability": 0.8016194403171539
+        },
+        {
+          "start": 73.86,
+          "end": 73.94,
+          "word": " Aur",
+          "probability": 0.8603734970092773
+        },
+        {
+          "start": 73.94,
+          "end": 74.44,
+          "word": " khatarnak",
+          "probability": 0.790891706943512
+        },
+        {
+          "start": 74.44,
+          "end": 74.58,
+          "word": " pe.",
+          "probability": 0.6152602434158325
+        }
+      ]
+    },
+    {
+      "start": 75.48,
+      "end": 82.26,
+      "text": " Insaan atom todkar roshni vana sakta hai. Par apni vanai hui ye lava, woh kabhi poori tara baar nahi nikal baega.",
+      "words": [
+        {
+          "start": 75.48,
+          "end": 75.9,
+          "word": " Insaan",
+          "probability": 0.6748294234275818
+        },
+        {
+          "start": 75.9,
+          "end": 76.2,
+          "word": " atom",
+          "probability": 0.9617685675621033
+        },
+        {
+          "start": 76.2,
+          "end": 76.56,
+          "word": " todkar",
+          "probability": 0.4866723616917928
+        },
+        {
+          "start": 76.56,
+          "end": 76.9,
+          "word": " roshni",
+          "probability": 0.8186034758885702
+        },
+        {
+          "start": 76.9,
+          "end": 77.12,
+          "word": " vana",
+          "probability": 0.5071408152580261
+        },
+        {
+          "start": 77.12,
+          "end": 77.4,
+          "word": " sakta",
+          "probability": 0.7611447870731354
+        },
+        {
+          "start": 77.4,
+          "end": 77.48,
+          "word": " hai.",
+          "probability": 0.9623317122459412
+        },
+        {
+          "start": 78.28,
+          "end": 78.38,
+          "word": " Par",
+          "probability": 0.6905156373977661
+        },
+        {
+          "start": 78.38,
+          "end": 78.62,
+          "word": " apni",
+          "probability": 0.9575814306735992
+        },
+        {
+          "start": 78.62,
+          "end": 78.88,
+          "word": " vanai",
+          "probability": 0.46384088695049286
+        },
+        {
+          "start": 78.88,
+          "end": 79.1,
+          "word": " hui",
+          "probability": 0.7261741161346436
+        },
+        {
+          "start": 79.1,
+          "end": 79.24,
+          "word": " ye",
+          "probability": 0.787226140499115
+        },
+        {
+          "start": 79.24,
+          "end": 79.6,
+          "word": " lava,",
+          "probability": 0.2437143474817276
+        },
+        {
+          "start": 80.52,
+          "end": 80.62,
+          "word": " woh",
+          "probability": 0.19426095485687256
+        },
+        {
+          "start": 80.62,
+          "end": 80.86,
+          "word": " kabhi",
+          "probability": 0.8672326803207397
+        },
+        {
+          "start": 80.86,
+          "end": 81.2,
+          "word": " poori",
+          "probability": 0.8843833804130554
+        },
+        {
+          "start": 81.2,
+          "end": 81.36,
+          "word": " tara",
+          "probability": 0.33412566781044006
+        },
+        {
+          "start": 81.36,
+          "end": 81.68,
+          "word": " baar",
+          "probability": 0.4188637137413025
+        },
+        {
+          "start": 81.68,
+          "end": 81.8,
+          "word": " nahi",
+          "probability": 0.8078538477420807
+        },
+        {
+          "start": 81.8,
+          "end": 82.0,
+          "word": " nikal",
+          "probability": 0.7979158759117126
+        },
+        {
+          "start": 82.0,
+          "end": 82.26,
+          "word": " baega.",
+          "probability": 0.567715659737587
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.12,
+      "word": " Ye",
+      "probability": 0.00023888835858087987
+    },
+    {
+      "start": 0.12,
+      "end": 0.34,
+      "word": " ek",
+      "probability": 0.020802728831768036
+    },
+    {
+      "start": 0.34,
+      "end": 0.78,
+      "word": " pathar",
+      "probability": 0.8148820698261261
+    },
+    {
+      "start": 0.78,
+      "end": 1.06,
+      "word": " nahi",
+      "probability": 0.9355474710464478
+    },
+    {
+      "start": 1.06,
+      "end": 1.2,
+      "word": " hai.",
+      "probability": 0.5922579169273376
+    },
+    {
+      "start": 2.08,
+      "end": 2.14,
+      "word": " Ye",
+      "probability": 0.9343026280403137
+    },
+    {
+      "start": 2.14,
+      "end": 2.58,
+      "word": " duniya",
+      "probability": 0.9199078679084778
+    },
+    {
+      "start": 2.58,
+      "end": 2.72,
+      "word": " ka",
+      "probability": 0.9766538739204407
+    },
+    {
+      "start": 2.72,
+      "end": 3.3,
+      "word": " sbse",
+      "probability": 0.556516190369924
+    },
+    {
+      "start": 3.3,
+      "end": 3.9,
+      "word": " khatarnak",
+      "probability": 0.8417783677577972
+    },
+    {
+      "start": 3.9,
+      "end": 4.34,
+      "word": " padarth",
+      "probability": 0.7198821306228638
+    },
+    {
+      "start": 4.34,
+      "end": 4.52,
+      "word": " hai.",
+      "probability": 0.9005501866340637
+    },
+    {
+      "start": 5.54,
+      "end": 5.82,
+      "word": " Paas",
+      "probability": 0.7541447579860687
+    },
+    {
+      "start": 5.82,
+      "end": 6.04,
+      "word": " khade",
+      "probability": 0.43105873465538025
+    },
+    {
+      "start": 6.04,
+      "end": 6.38,
+      "word": " honeke",
+      "probability": 0.4373844961325328
+    },
+    {
+      "start": 6.38,
+      "end": 6.68,
+      "word": " sirf",
+      "probability": 0.5774742364883423
+    },
+    {
+      "start": 6.68,
+      "end": 7.0,
+      "word": " paanch",
+      "probability": 0.7866396903991699
+    },
+    {
+      "start": 7.0,
+      "end": 7.2,
+      "word": " minute",
+      "probability": 0.4164465665817261
+    },
+    {
+      "start": 7.2,
+      "end": 8.3,
+      "word": " aur",
+      "probability": 0.714887261390686
+    },
+    {
+      "start": 8.3,
+      "end": 8.66,
+      "word": " zindagi",
+      "probability": 0.9301782449086508
+    },
+    {
+      "start": 8.66,
+      "end": 9.02,
+      "word": " khatam.",
+      "probability": 0.9612605969111124
+    },
+    {
+      "start": 10.4,
+      "end": 10.74,
+      "word": " 26",
+      "probability": 0.9214817881584167
+    },
+    {
+      "start": 10.74,
+      "end": 11.26,
+      "word": " april",
+      "probability": 0.523318774998188
+    },
+    {
+      "start": 11.26,
+      "end": 11.96,
+      "word": " 1986,",
+      "probability": 0.6211584806442261
+    },
+    {
+      "start": 12.98,
+      "end": 13.52,
+      "word": " Chernobyl.",
+      "probability": 0.9878708124160767
+    },
+    {
+      "start": 14.44,
+      "end": 14.84,
+      "word": " Reactor",
+      "probability": 0.9122804701328278
+    },
+    {
+      "start": 14.84,
+      "end": 15.16,
+      "word": " nr.",
+      "probability": 0.21509438566863537
+    },
+    {
+      "start": 15.16,
+      "end": 15.42,
+      "word": " 4",
+      "probability": 0.9037624001502991
+    },
+    {
+      "start": 15.42,
+      "end": 15.58,
+      "word": " mein",
+      "probability": 0.529930591583252
+    },
+    {
+      "start": 15.58,
+      "end": 15.7,
+      "word": " ek",
+      "probability": 0.9292524456977844
+    },
+    {
+      "start": 15.7,
+      "end": 15.94,
+      "word": " late",
+      "probability": 0.9627451300621033
+    },
+    {
+      "start": 15.94,
+      "end": 16.16,
+      "word": " night",
+      "probability": 0.8283432722091675
+    },
+    {
+      "start": 16.16,
+      "end": 16.44,
+      "word": " safety",
+      "probability": 0.9926949739456177
+    },
+    {
+      "start": 16.44,
+      "end": 16.8,
+      "word": " test",
+      "probability": 0.9415730237960815
+    },
+    {
+      "start": 16.8,
+      "end": 17.0,
+      "word": " chal",
+      "probability": 0.9504400491714478
+    },
+    {
+      "start": 17.0,
+      "end": 17.18,
+      "word": " raha",
+      "probability": 0.8482178151607513
+    },
+    {
+      "start": 17.18,
+      "end": 17.32,
+      "word": " tha.",
+      "probability": 0.9555361866950989
+    },
+    {
+      "start": 18.38,
+      "end": 18.7,
+      "word": " Test",
+      "probability": 0.9419368505477905
+    },
+    {
+      "start": 18.7,
+      "end": 19.08,
+      "word": " ghalat",
+      "probability": 0.6402815183003744
+    },
+    {
+      "start": 19.08,
+      "end": 19.32,
+      "word": " hua,",
+      "probability": 0.7704386115074158
+    },
+    {
+      "start": 19.9,
+      "end": 20.32,
+      "word": " aur",
+      "probability": 0.9841042757034302
+    },
+    {
+      "start": 20.32,
+      "end": 20.56,
+      "word": " reactor",
+      "probability": 0.959193766117096
+    },
+    {
+      "start": 20.56,
+      "end": 20.8,
+      "word": " pat",
+      "probability": 0.5841837525367737
+    },
+    {
+      "start": 20.8,
+      "end": 21.04,
+      "word": " kaya.",
+      "probability": 0.20864402502775192
+    },
+    {
+      "start": 22.08,
+      "end": 22.4,
+      "word": " Duniya",
+      "probability": 0.9399535953998566
+    },
+    {
+      "start": 22.4,
+      "end": 22.52,
+      "word": " ka",
+      "probability": 0.992351233959198
+    },
+    {
+      "start": 22.52,
+      "end": 23.1,
+      "word": " sbse",
+      "probability": 0.9759494463602701
+    },
+    {
+      "start": 23.1,
+      "end": 23.34,
+      "word": " bura",
+      "probability": 0.6495333313941956
+    },
+    {
+      "start": 23.34,
+      "end": 23.6,
+      "word": " nuclear",
+      "probability": 0.9822731614112854
+    },
+    {
+      "start": 23.6,
+      "end": 24.1,
+      "word": " accident.",
+      "probability": 0.9953805208206177
+    },
+    {
+      "start": 24.96,
+      "end": 25.32,
+      "word": " Kaur",
+      "probability": 0.36010805889964104
+    },
+    {
+      "start": 25.32,
+      "end": 25.46,
+      "word": " ki",
+      "probability": 0.9150492548942566
+    },
+    {
+      "start": 25.46,
+      "end": 25.8,
+      "word": " garmi",
+      "probability": 0.7062368094921112
+    },
+    {
+      "start": 25.8,
+      "end": 25.92,
+      "word": " ne",
+      "probability": 0.5607506632804871
+    },
+    {
+      "start": 25.92,
+      "end": 26.24,
+      "word": " uranium",
+      "probability": 0.8814088106155396
+    },
+    {
+      "start": 26.24,
+      "end": 26.58,
+      "word": " fuel",
+      "probability": 0.9892503023147583
+    },
+    {
+      "start": 26.58,
+      "end": 26.76,
+      "word": " ko",
+      "probability": 0.969266951084137
+    },
+    {
+      "start": 26.76,
+      "end": 27.06,
+      "word": " pighla",
+      "probability": 0.5862303326527277
+    },
+    {
+      "start": 27.06,
+      "end": 27.3,
+      "word": " diya.",
+      "probability": 0.5641274005174637
+    },
+    {
+      "start": 27.939999999999998,
+      "end": 28.5,
+      "word": " Pighla",
+      "probability": 0.31572403758764267
+    },
+    {
+      "start": 28.5,
+      "end": 28.82,
+      "word": " fuel,",
+      "probability": 0.5376184582710266
+    },
+    {
+      "start": 29.24,
+      "end": 29.76,
+      "word": " concrete",
+      "probability": 0.9868369102478027
+    },
+    {
+      "start": 29.76,
+      "end": 30.18,
+      "word": " aur",
+      "probability": 0.00018672125588636845
+    },
+    {
+      "start": 30.18,
+      "end": 30.48,
+      "word": " rak.",
+      "probability": 0.3326731026172638
+    },
+    {
+      "start": 31.3,
+      "end": 31.44,
+      "word": " Ek",
+      "probability": 0.3312566578388214
+    },
+    {
+      "start": 31.44,
+      "end": 31.74,
+      "word": " laava",
+      "probability": 0.08496376918628812
+    },
+    {
+      "start": 31.74,
+      "end": 31.88,
+      "word": " ki",
+      "probability": 0.5203149318695068
+    },
+    {
+      "start": 31.88,
+      "end": 32.02,
+      "word": " tara",
+      "probability": 0.5067447423934937
+    },
+    {
+      "start": 32.02,
+      "end": 32.18,
+      "word": " mil",
+      "probability": 0.8390063047409058
+    },
+    {
+      "start": 32.18,
+      "end": 33.24,
+      "word": " gaye.",
+      "probability": 0.5902863293886185
+    },
+    {
+      "start": 33.26,
+      "end": 33.5,
+      "word": " Isko",
+      "probability": 0.6208060383796692
+    },
+    {
+      "start": 33.5,
+      "end": 33.78,
+      "word": " naam",
+      "probability": 0.9725668132305145
+    },
+    {
+      "start": 33.78,
+      "end": 34.02,
+      "word": " mila,",
+      "probability": 0.9175046980381012
+    },
+    {
+      "start": 34.6,
+      "end": 35.08,
+      "word": " corium.",
+      "probability": 0.3988904729485512
+    },
+    {
+      "start": 36.18,
+      "end": 36.28,
+      "word": " Woh",
+      "probability": 0.2753618722781539
+    },
+    {
+      "start": 36.28,
+      "end": 36.58,
+      "word": " laava",
+      "probability": 0.8027012944221497
+    },
+    {
+      "start": 36.58,
+      "end": 37.04,
+      "word": " reactor",
+      "probability": 0.5994049310684204
+    },
+    {
+      "start": 37.04,
+      "end": 37.2,
+      "word": " ke",
+      "probability": 0.7942319512367249
+    },
+    {
+      "start": 37.2,
+      "end": 37.48,
+      "word": " basement",
+      "probability": 0.5189743041992188
+    },
+    {
+      "start": 37.48,
+      "end": 37.7,
+      "word": " me",
+      "probability": 0.7348840832710266
+    },
+    {
+      "start": 37.7,
+      "end": 37.88,
+      "word": " bahh",
+      "probability": 0.23793115094304085
+    },
+    {
+      "start": 37.88,
+      "end": 38.02,
+      "word": " gaya.",
+      "probability": 0.8157196044921875
+    },
+    {
+      "start": 38.9,
+      "end": 39.0,
+      "word": " Aur",
+      "probability": 0.9240238070487976
+    },
+    {
+      "start": 39.0,
+      "end": 39.18,
+      "word": " waha",
+      "probability": 0.4170910194516182
+    },
+    {
+      "start": 39.18,
+      "end": 39.56,
+      "word": " thanda",
+      "probability": 0.8138055801391602
+    },
+    {
+      "start": 39.56,
+      "end": 39.94,
+      "word": " hokar",
+      "probability": 0.5456801727414131
+    },
+    {
+      "start": 39.94,
+      "end": 40.12,
+      "word": " cham",
+      "probability": 0.350655660033226
+    },
+    {
+      "start": 40.12,
+      "end": 40.34,
+      "word": " gaya.",
+      "probability": 0.9691430330276489
+    },
+    {
+      "start": 41.3,
+      "end": 41.6,
+      "word": " Safai",
+      "probability": 0.6543506383895874
+    },
+    {
+      "start": 41.6,
+      "end": 41.96,
+      "word": " karmchar",
+      "probability": 0.4980771044890086
+    },
+    {
+      "start": 41.96,
+      "end": 42.12,
+      "word": " yon",
+      "probability": 0.5162291675806046
+    },
+    {
+      "start": 42.12,
+      "end": 42.26,
+      "word": " ko",
+      "probability": 0.3268563449382782
+    },
+    {
+      "start": 42.26,
+      "end": 42.38,
+      "word": " woh",
+      "probability": 0.2809978127479553
+    },
+    {
+      "start": 42.38,
+      "end": 42.74,
+      "word": " haathi",
+      "probability": 0.5031803846359253
+    },
+    {
+      "start": 42.74,
+      "end": 42.9,
+      "word": " ke",
+      "probability": 0.9898264408111572
+    },
+    {
+      "start": 42.9,
+      "end": 43.18,
+      "word": " pair",
+      "probability": 0.40157976746559143
+    },
+    {
+      "start": 43.18,
+      "end": 43.42,
+      "word": " jasi",
+      "probability": 0.5862579196691513
+    },
+    {
+      "start": 43.42,
+      "end": 43.72,
+      "word": " lagi.",
+      "probability": 0.8746203482151031
+    },
+    {
+      "start": 44.4,
+      "end": 44.8,
+      "word": " Naam",
+      "probability": 0.87095507979393
+    },
+    {
+      "start": 44.8,
+      "end": 46.04,
+      "word": " Elephant's",
+      "probability": 0.7063992321491241
+    },
+    {
+      "start": 46.04,
+      "end": 46.14,
+      "word": " Foot.",
+      "probability": 0.5848311185836792
+    },
+    {
+      "start": 47.4,
+      "end": 47.66,
+      "word": " Iski",
+      "probability": 0.8361427187919617
+    },
+    {
+      "start": 47.66,
+      "end": 48.08,
+      "word": " radiation,",
+      "probability": 0.7887221574783325
+    },
+    {
+      "start": 48.94,
+      "end": 49.26,
+      "word": " 8",
+      "probability": 0.7858452200889587
+    },
+    {
+      "start": 49.26,
+      "end": 49.46,
+      "word": "-10",
+      "probability": 0.6244666129350662
+    },
+    {
+      "start": 49.46,
+      "end": 50.04,
+      "word": ",000",
+      "probability": 0.8059117496013641
+    },
+    {
+      "start": 50.04,
+      "end": 50.28,
+      "word": " roh",
+      "probability": 0.20069830119609833
+    },
+    {
+      "start": 50.28,
+      "end": 50.5,
+      "word": " inchon",
+      "probability": 0.741087019443512
+    },
+    {
+      "start": 50.5,
+      "end": 50.66,
+      "word": " per",
+      "probability": 0.48401108384132385
+    },
+    {
+      "start": 50.66,
+      "end": 50.86,
+      "word": " hour.",
+      "probability": 0.9840978980064392
+    },
+    {
+      "start": 51.8,
+      "end": 52.0,
+      "word": " Sirf",
+      "probability": 0.612005278468132
+    },
+    {
+      "start": 52.0,
+      "end": 52.3,
+      "word": " paanch",
+      "probability": 0.5343440175056458
+    },
+    {
+      "start": 52.3,
+      "end": 52.42,
+      "word": " minute",
+      "probability": 0.21261057257652283
+    },
+    {
+      "start": 52.42,
+      "end": 52.74,
+      "word": " paas",
+      "probability": 0.6119608283042908
+    },
+    {
+      "start": 52.74,
+      "end": 52.98,
+      "word": " rahena.",
+      "probability": 0.4944957494735718
+    },
+    {
+      "start": 53.84,
+      "end": 53.94,
+      "word": " Ek",
+      "probability": 0.919486939907074
+    },
+    {
+      "start": 53.94,
+      "end": 54.3,
+      "word": " insaan",
+      "probability": 0.7068241238594055
+    },
+    {
+      "start": 54.3,
+      "end": 54.44,
+      "word": " ke",
+      "probability": 0.8794317841529846
+    },
+    {
+      "start": 54.44,
+      "end": 54.58,
+      "word": " liye",
+      "probability": 0.8848647177219391
+    },
+    {
+      "start": 54.58,
+      "end": 54.88,
+      "word": " moth",
+      "probability": 0.6741910129785538
+    },
+    {
+      "start": 54.88,
+      "end": 55.0,
+      "word": " ka",
+      "probability": 0.7139098644256592
+    },
+    {
+      "start": 55.0,
+      "end": 55.42,
+      "word": " poora",
+      "probability": 0.6956827044487
+    },
+    {
+      "start": 55.42,
+      "end": 55.64,
+      "word": " toes.",
+      "probability": 0.3378792405128479
+    },
+    {
+      "start": 56.459999999999994,
+      "end": 56.98,
+      "word": " Iska",
+      "probability": 0.0017683223995845765
+    },
+    {
+      "start": 56.98,
+      "end": 57.12,
+      "word": " ek",
+      "probability": 0.6556814312934875
+    },
+    {
+      "start": 57.12,
+      "end": 57.22,
+      "word": " hi",
+      "probability": 0.19285686314105988
+    },
+    {
+      "start": 57.22,
+      "end": 57.42,
+      "word": " foto",
+      "probability": 0.6294535994529724
+    },
+    {
+      "start": 57.42,
+      "end": 57.62,
+      "word": " hai.",
+      "probability": 0.5421761274337769
+    },
+    {
+      "start": 58.54,
+      "end": 59.06,
+      "word": " Kamrapahiya",
+      "probability": 0.3541724160313606
+    },
+    {
+      "start": 59.06,
+      "end": 59.26,
+      "word": " gadi",
+      "probability": 0.8457961678504944
+    },
+    {
+      "start": 59.26,
+      "end": 59.4,
+      "word": " par",
+      "probability": 0.8013688325881958
+    },
+    {
+      "start": 59.4,
+      "end": 59.68,
+      "word": " rakkar",
+      "probability": 0.8224804103374481
+    },
+    {
+      "start": 59.68,
+      "end": 60.0,
+      "word": " poot",
+      "probability": 0.5166642367839813
+    },
+    {
+      "start": 60.0,
+      "end": 60.28,
+      "word": " door",
+      "probability": 0.6672138124704361
+    },
+    {
+      "start": 60.28,
+      "end": 60.38,
+      "word": " se",
+      "probability": 0.779294490814209
+    },
+    {
+      "start": 60.38,
+      "end": 60.52,
+      "word": " khi",
+      "probability": 0.5065887719392776
+    },
+    {
+      "start": 60.52,
+      "end": 60.64,
+      "word": " ja",
+      "probability": 0.5632341504096985
+    },
+    {
+      "start": 60.64,
+      "end": 60.78,
+      "word": " gaya.",
+      "probability": 0.6395085006952286
+    },
+    {
+      "start": 61.68,
+      "end": 61.92,
+      "word": " Ek",
+      "probability": 0.45421624183654785
+    },
+    {
+      "start": 61.92,
+      "end": 62.34,
+      "word": " jhalak",
+      "probability": 0.8177284995714823
+    },
+    {
+      "start": 62.34,
+      "end": 63.3,
+      "word": " jo",
+      "probability": 0.6022531986236572
+    },
+    {
+      "start": 63.3,
+      "end": 63.56,
+      "word": " aaj",
+      "probability": 0.8207874298095703
+    },
+    {
+      "start": 63.56,
+      "end": 63.68,
+      "word": " tak",
+      "probability": 0.33405420184135437
+    },
+    {
+      "start": 63.68,
+      "end": 64.04,
+      "word": " taraati",
+      "probability": 0.4662913183371226
+    },
+    {
+      "start": 64.04,
+      "end": 64.2,
+      "word": " hai.",
+      "probability": 0.7054142355918884
+    },
+    {
+      "start": 65.1,
+      "end": 65.5,
+      "word": " 2016",
+      "probability": 0.845086395740509
+    },
+    {
+      "start": 65.5,
+      "end": 66.06,
+      "word": " me",
+      "probability": 0.3157704472541809
+    },
+    {
+      "start": 66.06,
+      "end": 66.26,
+      "word": " iss",
+      "probability": 0.41497090458869934
+    },
+    {
+      "start": 66.26,
+      "end": 66.56,
+      "word": " reactor",
+      "probability": 0.8573770523071289
+    },
+    {
+      "start": 66.56,
+      "end": 66.78,
+      "word": " par",
+      "probability": 0.8154051899909973
+    },
+    {
+      "start": 66.78,
+      "end": 66.92,
+      "word": " ek",
+      "probability": 0.9177933931350708
+    },
+    {
+      "start": 66.92,
+      "end": 67.34,
+      "word": " vishal",
+      "probability": 0.6589043140411377
+    },
+    {
+      "start": 67.34,
+      "end": 67.78,
+      "word": " steel",
+      "probability": 0.7295054793357849
+    },
+    {
+      "start": 67.78,
+      "end": 68.24,
+      "word": " arch",
+      "probability": 0.8803446888923645
+    },
+    {
+      "start": 68.24,
+      "end": 68.62,
+      "word": " chadha",
+      "probability": 0.7150881489117941
+    },
+    {
+      "start": 68.62,
+      "end": 68.84,
+      "word": " diya",
+      "probability": 0.8229771554470062
+    },
+    {
+      "start": 68.84,
+      "end": 69.0,
+      "word": " gaya.",
+      "probability": 0.9664588272571564
+    },
+    {
+      "start": 69.48,
+      "end": 69.78,
+      "word": " Lekin",
+      "probability": 0.6131698985894521
+    },
+    {
+      "start": 69.78,
+      "end": 70.28,
+      "word": " Elephant's",
+      "probability": 0.5204747232298056
+    },
+    {
+      "start": 70.28,
+      "end": 70.38,
+      "word": " Foot",
+      "probability": 0.4382517337799072
+    },
+    {
+      "start": 70.38,
+      "end": 70.54,
+      "word": " woh",
+      "probability": 0.29670313000679016
+    },
+    {
+      "start": 70.54,
+      "end": 70.66,
+      "word": " hi",
+      "probability": 0.3842630982398987
+    },
+    {
+      "start": 70.66,
+      "end": 70.76,
+      "word": " hai.",
+      "probability": 0.7483689188957214
+    },
+    {
+      "start": 71.52,
+      "end": 71.66,
+      "word": " Woh",
+      "probability": 0.340265030041337
+    },
+    {
+      "start": 71.66,
+      "end": 71.98,
+      "word": " sadi",
+      "probability": 0.4776446223258972
+    },
+    {
+      "start": 71.98,
+      "end": 72.08,
+      "word": " ho",
+      "probability": 0.339973121881485
+    },
+    {
+      "start": 72.08,
+      "end": 72.22,
+      "word": " tak",
+      "probability": 0.7778591513633728
+    },
+    {
+      "start": 72.22,
+      "end": 72.54,
+      "word": " thanda",
+      "probability": 0.844681054353714
+    },
+    {
+      "start": 72.54,
+      "end": 72.78,
+      "word": " hote",
+      "probability": 0.585161842405796
+    },
+    {
+      "start": 72.78,
+      "end": 73.08,
+      "word": " rahega.",
+      "probability": 0.8016194403171539
+    },
+    {
+      "start": 73.86,
+      "end": 73.94,
+      "word": " Aur",
+      "probability": 0.8603734970092773
+    },
+    {
+      "start": 73.94,
+      "end": 74.44,
+      "word": " khatarnak",
+      "probability": 0.790891706943512
+    },
+    {
+      "start": 74.44,
+      "end": 74.58,
+      "word": " pe.",
+      "probability": 0.6152602434158325
+    },
+    {
+      "start": 75.48,
+      "end": 75.9,
+      "word": " Insaan",
+      "probability": 0.6748294234275818
+    },
+    {
+      "start": 75.9,
+      "end": 76.2,
+      "word": " atom",
+      "probability": 0.9617685675621033
+    },
+    {
+      "start": 76.2,
+      "end": 76.56,
+      "word": " todkar",
+      "probability": 0.4866723616917928
+    },
+    {
+      "start": 76.56,
+      "end": 76.9,
+      "word": " roshni",
+      "probability": 0.8186034758885702
+    },
+    {
+      "start": 76.9,
+      "end": 77.12,
+      "word": " vana",
+      "probability": 0.5071408152580261
+    },
+    {
+      "start": 77.12,
+      "end": 77.4,
+      "word": " sakta",
+      "probability": 0.7611447870731354
+    },
+    {
+      "start": 77.4,
+      "end": 77.48,
+      "word": " hai.",
+      "probability": 0.9623317122459412
+    },
+    {
+      "start": 78.28,
+      "end": 78.38,
+      "word": " Par",
+      "probability": 0.6905156373977661
+    },
+    {
+      "start": 78.38,
+      "end": 78.62,
+      "word": " apni",
+      "probability": 0.9575814306735992
+    },
+    {
+      "start": 78.62,
+      "end": 78.88,
+      "word": " vanai",
+      "probability": 0.46384088695049286
+    },
+    {
+      "start": 78.88,
+      "end": 79.1,
+      "word": " hui",
+      "probability": 0.7261741161346436
+    },
+    {
+      "start": 79.1,
+      "end": 79.24,
+      "word": " ye",
+      "probability": 0.787226140499115
+    },
+    {
+      "start": 79.24,
+      "end": 79.6,
+      "word": " lava,",
+      "probability": 0.2437143474817276
+    },
+    {
+      "start": 80.52,
+      "end": 80.62,
+      "word": " woh",
+      "probability": 0.19426095485687256
+    },
+    {
+      "start": 80.62,
+      "end": 80.86,
+      "word": " kabhi",
+      "probability": 0.8672326803207397
+    },
+    {
+      "start": 80.86,
+      "end": 81.2,
+      "word": " poori",
+      "probability": 0.8843833804130554
+    },
+    {
+      "start": 81.2,
+      "end": 81.36,
+      "word": " tara",
+      "probability": 0.33412566781044006
+    },
+    {
+      "start": 81.36,
+      "end": 81.68,
+      "word": " baar",
+      "probability": 0.4188637137413025
+    },
+    {
+      "start": 81.68,
+      "end": 81.8,
+      "word": " nahi",
+      "probability": 0.8078538477420807
+    },
+    {
+      "start": 81.8,
+      "end": 82.0,
+      "word": " nikal",
+      "probability": 0.7979158759117126
+    },
+    {
+      "start": 82.0,
+      "end": 82.26,
+      "word": " baega.",
+      "probability": 0.567715659737587
+    }
+  ]
+}
