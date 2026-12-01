@@ -132,8 +132,8 @@ const Tank: React.FC<{ p: V3; h: number; r: number; leak?: number; paintK?: numb
 );
 
 // a wall of molasses with a curling crest (normalised profile scaled by h)
-const WaveWall: React.FC<{ p: V3; h: number; w: number; k?: number; crest?: string }> = ({ p, h, w, k = 1, crest = "#a4551a" }) => {
-  const S = (nx: number, ny: number): [number, number] => [nx * h * 0.42, ny * h];
+const WaveWall: React.FC<{ p: V3; h: number; w: number; k?: number; crest?: string; wide?: number }> = ({ p, h, w, k = 1, crest = "#a4551a", wide = 1 }) => {
+  const S = (nx: number, ny: number): [number, number] => [nx * h * 0.42 * wide, ny * h];
   const body: [number, number][] = [[-1.05, 0], [1.15, 0], [1.15, 0.52], [0.72, 0.74], [0.1, 0.9], [-0.62, 1.0], [-1.28, 0.9], [-1.5, 0.66], [-1.15, 0.58], [-0.66, 0.66], [-0.2, 0.6], [0.2, 0.36], [0.34, 0.1], [0.1, 0]]
     .map(([a, b]) => S(a, b));
   const lip: [number, number][] = [[-1.28, 0.9], [-0.62, 1.0], [0.1, 0.9], [0.72, 0.74], [0.66, 0.62], [0.02, 0.74], [-0.6, 0.84], [-1.2, 0.74]].map(([a, b]) => S(a, b));
@@ -235,8 +235,8 @@ const S1: React.FC<Ctx> = ({ t, f }) => {
     <Lights warm="#ffe0b0" />
     <Cobbles frost={0.35} />
     <Row side={-1} z0={4} n={5} h={17} seed={2} /><Row side={1} z0={4} n={5} h={15} seed={5} />
-    <WaveWall p={[0, 0, -24]} h={h} w={14} k={rise} />
-    <WaveWall p={[-5, 0, -18]} h={h * 0.62} w={8} k={rise} crest="#8d4415" />
+    <WaveWall p={[0, 0, -24]} h={h} w={14} k={rise} wide={1.7} />
+    <WaveWall p={[-5, 0, -18]} h={h * 0.62} w={8} k={rise} crest="#8d4415" wide={1.5} />
     <StreetLamp p={[-4.4, 0, -1]} h={5.4} />
     <StreetLamp p={[4.6, 0, -11]} h={5.6} flip />
     <Hydrant p={[4.2, 0, 2.2]} />
@@ -349,17 +349,17 @@ const S5: React.FC<Ctx> = ({ t, f }) => {
   const wall = seg(t, 56.42, 59.1);
   const rivet = (i: number) => {
     const u = clamp(pop * 3.4 - i / 7);
-    return { x: (i % 2 ? 1 : -1) * (14 + u * 15), y: Math.max(0.6, 9 + ((i * 37) % 40) / 10 - u * u * 7), z: 1 + u * 24, hide: u <= 0 };
+    const rx = ((i * 37) % 100) / 100 - 0.5, ry = ((i * 61) % 100) / 100; return { x: rx * (2 + u * 5), y: Math.max(0.6, 5.5 + ry * 5 - u * u * 5), z: 1 + u * 4, hide: u <= 0 };
   };
   return (<>
-    <Cam t={t} keys={[{ t: 48.4, pos: [-24, 6, 30], look: [0, 7, -8], fov: 60 },
-      { t: 53.5, pos: [-10, 5, 36], look: [0, 6, -6], fov: 58 },
-      { t: 56.4, pos: [6, 5, 38], look: [0, 6, -4], fov: 60 },
-      { t: 59.3, pos: [16, 5, 36], look: [0, 6, -2], fov: 64 }]} impacts={[[50.9, 0.07], [54.1, 0.22], [56.5, 0.3]]} />
+    <Cam t={t} keys={[{ t: 48.4, pos: [8, 6, 14], look: [0, 8, 0], fov: 62 },
+      { t: 53.5, pos: [4, 5, 16], look: [0, 7, 0], fov: 58 },
+      { t: 56.4, pos: [-6, 5, 26], look: [0, 6, -2], fov: 62 },
+      { t: 59.3, pos: [-10, 5, 32], look: [0, 6, -4], fov: 66 }]} impacts={[[50.9, 0.07], [54.1, 0.22], [56.5, 0.3]]} />
     <Lights warm="#ffd9a8" />
     <Cobbles frost={0.4} />
     <Tank p={[0, 0, -14]} h={18} r={15} crackK={tear} bulge={0.4 + 0.6 * tear} leak={0.6} />
-    {Array.from({ length: 14 }, (_, i) => { const r = rivet(i); return r.hide ? null : <Ball key={i} p={[r.x, r.y, r.z]} r={0.55} color="#c3c9d6" ink={0.05} />; })}
+    {Array.from({ length: 14 }, (_, i) => { const r = rivet(i); return r.hide ? null : <Ball key={i} p={[r.x, r.y, r.z]} r={0.3} color="#c3c9d6" ink={0.05} />; })}
     <CanvasPlane p={[11, 13.5, 8]} s={[4.2, 4.2]} px={[300, 300]} face draw={(c, W, H) => {
       c.fillStyle = "#f4f0e6"; c.beginPath(); c.arc(W / 2, H / 2, W / 2 - 6, 0, 7); c.fill(); c.strokeStyle = "#0b0d1a"; c.lineWidth = 12; c.stroke();
       c.fillStyle = "#b02020"; c.font = "900 62px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("12:30", W / 2, H * 0.34);
@@ -367,7 +367,7 @@ const S5: React.FC<Ctx> = ({ t, f }) => {
       c.lineWidth = 12; c.beginPath(); c.moveTo(0, 0); c.lineTo(0, -70); c.stroke();
       c.beginPath(); c.moveTo(0, 0); c.lineTo(-62, 34); c.stroke(); c.restore();
     }} />
-    {wall > 0 ? <WaveWall p={[0, 0, -2 + wall * 12]} h={11 + wall * 2} w={16} k={wall} /> : null}
+    {wall > 0 ? <WaveWall p={[0, 0, -2 + wall * 12]} h={11 + wall * 2} w={16} k={wall} wide={1.9} /> : null}
     <Glow p={[0, 4, -2]} r={10} color="rgba(255,190,120,.5)" o={0.6 * tear} />
     <Dust t={t * 1.4} n={18} area={[14, 9, 12]} color="rgba(255,235,200,.6)" fall />
   </>);
@@ -379,9 +379,9 @@ const S6: React.FC<Ctx> = ({ t, f }) => {
   const slide = seg(t, 62.94, 64.2);
   const tip = seg(t, 66.09, 67.4);
   return (<>
-    <Cam t={t} keys={[{ t: 59.3, pos: [-3, 3.4, 18], look: [-8, 5, -6], fov: 62 },
-      { t: 63, pos: [0, 3.6, 19], look: [2, 5, -6], fov: 60 },
-      { t: 68.1, pos: [3, 3.6, 18], look: [10, 5, -6], fov: 64 }]} impacts={[[62.9, 0.12], [66.1, 0.1]]} />
+    <Cam t={t} keys={[{ t: 59.3, pos: [-3, 3.6, 22], look: [-8, 5, -8], fov: 62 },
+      { t: 63, pos: [0, 3.8, 23], look: [2, 5, -8], fov: 60 },
+      { t: 68.1, pos: [3, 3.8, 22], look: [10, 5, -8], fov: 64 }]} impacts={[[62.9, 0.12], [66.1, 0.1]]} />
     <Lights warm="#ffcf9a" />
     <Cobbles frost={0.25} />
     <Row side={-1} z0={2} n={4} h={14} seed={3} />
@@ -393,8 +393,8 @@ const S6: React.FC<Ctx> = ({ t, f }) => {
       <Drips p={[0, 0, 3.4]} t={t} n={2} period={0.9} drop={4} color="#7a3a10" />
     </group>
     <Tram p={[14, 10.5, -12]} rot={-tip * 0.34} yaw={-0.12} />
-    <WaveWall p={[waveX, 0, -6]} h={11.5} w={12} k={1} />
-    <WaveWall p={[waveX - 12, 0, -1]} h={7.5} w={9} k={0.8} crest="#8d4415" />
+    <WaveWall p={[waveX, 0, -10]} h={11.5} w={12} k={1} wide={1.5} />
+    <WaveWall p={[waveX - 12, 0, -5]} h={7.5} w={9} k={0.8} crest="#8d4415" wide={1.4} />
     <Glow p={[waveX, 6, -4]} r={8} color="rgba(255,180,110,.35)" o={0.45} />
     <Dust t={t * 1.1} n={14} area={[16, 7, 10]} color="rgba(255,228,180,.55)" fall />
   </>);
@@ -414,9 +414,9 @@ const S7: React.FC<Ctx> = ({ t, f }) => {
     <Row side={-1} z0={-2} n={3} h={13} seed={6} /><Row side={1} z0={-2} n={3} h={12} seed={9} />
     <Syrup s={[70, 70]} t={t} thick={lerp(0.7, 1, cold)} />
     <Person p={[-0.6, 0, 0]} h={2.4} look={WORKER} f={f} pose={{ mood: "worry", arms: lean > 0.3 ? "up" : "hold", hunch: 0.3, nerv: 0.7, sweat: 0.5 }} />
-    <CanvasPlane p={[-0.6, 0.42, 0.55]} s={[4.4, 1.4]} px={[256, 90]} draw={(c, W, H) => { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "rgba(58,26,5,0)"); g.addColorStop(0.35, "rgba(46,20,3,.97)"); g.addColorStop(1, "rgba(34,14,2,1)"); c.fillStyle = g; c.fillRect(0, 0, W, H); c.globalAlpha = 0.5; c.fillStyle = "#a4551a"; c.fillRect(0, 0, W, 6); }} />
+    <CanvasPlane p={[-0.6, 0.34, 0.55]} s={[5.2, 1.3]} px={[256, 128]} draw={(c, W, H) => { const g = c.createRadialGradient(W / 2, H * 0.55, 6, W / 2, H * 0.55, W * 0.5); g.addColorStop(0, "rgba(40,17,3,1)"); g.addColorStop(0.62, "rgba(46,20,3,.96)"); g.addColorStop(1, "rgba(46,20,3,0)"); c.fillStyle = g; c.fillRect(0, 0, W, H); c.globalAlpha = 0.45; c.fillStyle = "#a4551a"; c.beginPath(); c.ellipse(W / 2, H * 0.3, W * 0.34, 5, 0, 0, 7); c.fill(); }} />
     <Person p={[3.2, 0, 1.4]} h={2.4} look={RESCUER} f={f} pose={{ mood: "angry", arms: "point", armR: [-0.2, 1.15] }} />
-    <Extrude p={[1.4, 1.5, 0.7]} pts={[[0, 0.08], [3.2, 0.24], [3.2, 0.0], [0, -0.16]]} depth={0.06} color="#c9a06a" rot={[0, 0, 0.12]} line={2} />
+    <Extrude p={[-0.3, 1.34, 0.7]} pts={[[0, 0.05], [3.3, 0.2], [3.3, 0.0], [0, -0.11]]} depth={0.05} color="#c9a06a" rot={[0, 0, 0.06]} line={2} />
     <Drips p={[-0.6, 0, 0.8]} t={t} n={2} period={1.6} drop={1.2} color="#3f1f08" k={0.6} />
     {card1 > 0 ? <Paper p={[-3.2, 6.4, 2]} s={[5, 3.2]} rot={[0, 0.28, 0.03]} head="BOSTON POST" big="21 DEAD" sub="150 INJURED" /> : null}
     {card2 > 0 ? <Paper p={[3.2, 6.6, 2]} s={[5, 3.2]} rot={[0, -0.28, -0.03]} head="NORTH END" big="21 LOG" sub="DEDH SAU ZAKHMI" /> : null}
@@ -445,7 +445,7 @@ const S8: React.FC<Ctx> = ({ t, f }) => {
       <Sign p={[0, 0.02, 2.4]} rot={[-Math.PI / 2, 0, 0]} s={[4.6, 0.8]} text="JO THA" bg="#ffe6e6" fg="#b02020" size={64} />
       {plate > 0 ? <Sign p={[0, 2.4, 0]} s={[5.4, 1.1 * plate]} text="AADHA!" bg="#b02020" fg="#fff5e0" size={86} /> : null}
     </group>
-    <CanvasPlane p={[6.2, 1.9, 1.6]} s={[5.4, 3.2]} px={[420, 260]} frame="#7c88a0" draw={(c, W, H) => {
+    <CanvasPlane p={[5.2, 1.9, 1.6]} s={[5.4, 3.2]} px={[420, 260]} frame="#7c88a0" draw={(c, W, H) => {
       c.fillStyle = "rgba(190,225,255,.35)"; c.fillRect(0, 0, W, H);
       c.strokeStyle = "rgba(255,255,255,.75)"; c.lineWidth = 3; c.strokeRect(6, 6, W - 12, H - 12);
       c.strokeStyle = "#20160c"; c.lineWidth = 6; c.beginPath();
@@ -455,7 +455,7 @@ const S8: React.FC<Ctx> = ({ t, f }) => {
       c.stroke();
       if (glass > 0.4) { c.lineWidth = 4; c.beginPath(); c.moveTo(W * 0.5, H * 0.5); c.lineTo(W * 0.5 - 120 * glass, H * 0.5 + 90 * glass); c.moveTo(W * 0.5, H * 0.5); c.lineTo(W * 0.5 + 130 * glass, H * 0.5 + 80 * glass); c.stroke(); }
     }} />
-    <Sign p={[6.2, 0.02, 1.6]} rot={[-Math.PI / 2, 0, 0]} s={[5.6, 0.85]} text="THAND MEIN KANCH" bg="#eef4ff" fg="#123" size={64} />
+    <Sign p={[5.2, 0.02, 1.6]} rot={[-Math.PI / 2, 0, 0]} s={[5.6, 0.85]} text="THAND MEIN KANCH" bg="#eef4ff" fg="#123" size={64} />
     {notest > 0 ? <Paper p={[0, 0.04, -4.2]} s={[8, 5]} head="TANK TEST" big="X" sub="KABHI NAHI HUA" /> : null}
   </>);
 };
