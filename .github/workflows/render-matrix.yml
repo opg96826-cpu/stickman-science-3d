@@ -60,6 +60,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Download shards
         uses: actions/download-artifact@v4
         with:
@@ -81,7 +83,7 @@ jobs:
         run: |
           ffmpeg -y -v error \
             -i engine/out/final-$COMP.mp4 \
-            -i engine/public/${COMP,,}-voice.wav \
+            -i engine/public/boston-molasses-voice.wav \
             -c:v copy -c:a aac -b:a 192k \
             -map 0:v -map 1:a \
             -shortest \
