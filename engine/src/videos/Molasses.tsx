@@ -12,7 +12,7 @@ import { Box, Cyl, CylMap, Ball, CanvasPlane, Shadow } from "../style/toon";
 import { Look } from "../style/puppet";
 import { Lights, Sign, Person, seg, lerp, clamp, V3, Grade } from "../style/kit";
 import { Glow, Dust, Shaft } from "../style/props";
-import { Cam, Key, Extrude, Arrow3D, Building, StreetLamp, Hydrant, Stars } from "../style/extra";
+import { Cam, Key, Extrude, Arrow3D, Building, StreetLamp, Hydrant } from "../style/extra";
 import CAPTIONS from "../../public/boston-molasses-captions.json";
 
 const FPS = 30, LEAD = 6, TAIL = 8;
@@ -96,8 +96,9 @@ const El: React.FC<{ z: number }> = ({ z }) => (
 const Tank: React.FC<{ p: V3; h: number; r: number; leak?: number; paintK?: number; crackK?: number; bulge?: number; t?: number }> = ({ p, h, r, leak = 0, paintK = 0, crackK = 0, bulge = 0 }) => (
   <group position={p}>
     <CylMap p={[0, h / 2, 0]} r={r} h={h} px={[1600, 800]} draw={(c, W, H) => {
-      c.fillStyle = "#98a0b2"; c.fillRect(0, 0, W, H);
-      c.strokeStyle = "#6d7486"; c.lineWidth = 4;
+      c.fillStyle = "#7b8396"; c.fillRect(0, 0, W, H);
+      const vg = c.createLinearGradient(0, 0, W, 0); vg.addColorStop(0, "rgba(18,22,34,.6)"); vg.addColorStop(0.18, "rgba(18,22,34,.05)"); vg.addColorStop(0.5, "rgba(255,255,255,.12)"); vg.addColorStop(0.82, "rgba(18,22,34,.05)"); vg.addColorStop(1, "rgba(18,22,34,.6)"); c.fillStyle = vg; c.fillRect(0, 0, W, H);
+      c.strokeStyle = "#5b6274"; c.lineWidth = 4;
       for (let i = 1; i < 5; i++) { c.beginPath(); c.moveTo(0, (i * H) / 5); c.lineTo(W, (i * H) / 5); c.stroke(); }
       for (let i = 0; i < 24; i++) { c.beginPath(); c.moveTo((i * W) / 24, 0); c.lineTo((i * W) / 24, H); c.stroke(); }
       for (let ry = 0; ry < 5; ry++) for (let rx = 0; rx < 24; rx++) {
@@ -106,7 +107,7 @@ const Tank: React.FC<{ p: V3; h: number; r: number; leak?: number; paintK?: numb
         c.strokeStyle = "#5a6070"; c.lineWidth = 2.4; c.stroke();
         c.fillStyle = "#7f8898"; c.beginPath(); c.arc(cx, cy + H / 5 - 18, 4.5, 0, 7); c.fill(); c.stroke();
       }
-      c.globalAlpha = 0.5; for (let i = 0; i < 30; i++) { const x = ((i * 137) % 100) / 100 * W, w = 8 + (i % 4) * 10; c.fillStyle = i % 3 ? "#5a3418" : "#6d3d1c"; c.fillRect(x, H * (0.12 + (i % 5) * 0.17), w, H * (0.2 + (i % 3) * 0.12)); } c.globalAlpha = 1;
+      c.globalAlpha = 0.45; for (let i = 0; i < 18; i++) { const x = ((i * 173) % 100) / 100 * W, w = 6 + (i % 5) * 9; c.fillStyle = i % 3 ? "#5a3418" : "#6d3d1c"; c.fillRect(x, H * (0.1 + (i % 6) * 0.14), w, H * (0.12 + (i % 4) * 0.1)); } c.globalAlpha = 1;
       if (leak > 0) { c.globalAlpha = 0.85 * clamp(leak); c.fillStyle = "#3f1f08"; for (let i = 0; i < 10; i++) { const u = i < 5 ? 0.86 + i * 0.028 : (i - 5) * 0.028; c.fillRect(u * W, H * 0.3, 12, H * 0.7); } c.globalAlpha = 1; }
       if (bulge > 0) { c.globalAlpha = 0.3 * bulge; c.fillStyle = "#2b3140"; for (let i = 0; i < 6; i++) { c.beginPath(); c.ellipse(W * (0.9 + i * 0.035) % W, H * 0.6, 26, 240, 0, 0, 7); c.fill(); } c.globalAlpha = 1; }
       if (paintK > 0) {
@@ -220,30 +221,29 @@ const Captions: React.FC = () => {
 /* ================= SCENE 1 — street canyon, the wave (0.00-9.17) ================= */
 const S1: React.FC<Ctx> = ({ t, f }) => {
   const rise = seg(t, 0.1, 3.0), whoa = seg(t, 3.0, 4.0);
-  const h = lerp(5.5, 12.5, rise);
+  const h = lerp(5, 9.5, rise);
   const kidBack = seg(t, 3.6, 4.5);
   const kidSquash = t > 3.55 && t < 3.75 ? 0.22 : t > 4.3 && t < 4.6 ? 0.16 : 0;
-  const kidZ = -3 + kidBack * 1.6;
+  const kidZ = -1.5 + kidBack * 1.4;
   const sig = seg(t, 6.5, 7.0);
   return (<>
-    <Cam t={t} keys={[{ t: 0, pos: [0, 1.1, -0.5], look: [0, 3.4, -30], fov: 68 },
-      { t: 3.2, pos: [0, 2.1, 1.8], look: [0, 4.6, -30], fov: 62 },
-      { t: 6.4, pos: [0, 3.4, 3.6], look: [0, 6.4, -31], fov: 56 },
-      { t: 9.2, pos: [0, 3.8, 4.6], look: [0, 7.2, -33], fov: 52 }]}
+    <Cam t={t} keys={[{ t: 0, pos: [0, 1.3, 3.0], look: [0, 5.0, -24], fov: 66 },
+      { t: 3.2, pos: [0, 2.2, 4.6], look: [0, 5.6, -24], fov: 62 },
+      { t: 6.4, pos: [0, 3.4, 6.2], look: [0, 6.4, -24], fov: 56 },
+      { t: 9.2, pos: [0, 3.8, 7.0], look: [0, 7.0, -25], fov: 52 }]}
       impacts={[[3.6, 0.06]]} />
     <Lights warm="#ffe0b0" />
     <Cobbles frost={0.35} />
     <Row side={-1} z0={4} n={5} h={17} seed={2} /><Row side={1} z0={4} n={5} h={15} seed={5} />
-    <El z={-16} />
-    <WaveWall p={[0, 0, -33]} h={h} w={13} k={rise} />
-    <WaveWall p={[-4.5, 0, -26]} h={h * 0.7} w={7} k={rise} crest="#8d4415" />
-    <StreetLamp p={[-4.4, 0, -2]} h={5.4} />
-    <StreetLamp p={[4.6, 0, -12]} h={5.6} flip />
-    <Hydrant p={[4.2, 0, 1.5]} />
-    <Glow p={[0, h * 0.9, -32]} r={7} color="rgba(255,180,110,.35)" o={0.5 * rise} />
-    <Person p={[-1.5, 0, kidZ]} h={2.1} look={KID} f={f} pose={{ mood: t < 3.6 ? "worry" : whoa > 0.5 ? "shock" : "worry", arms: whoa > 0.6 ? "head" : t > 5.2 ? "point" : "down", squash: kidSquash, lookX: -0.3, flip: true }} />
-    <Sign p={[-1.5, 4.2, -3.2]} s={[3.6, 0.9]} text="15 JAN 1919" bg="#f4ead6" fg="#20160c" size={86} />
-    {sig > 0 ? <Sign p={[3.1, 7.2, -28]} s={[3.4, 1.05 * sig]} text="56 KM/H" bg="#b02020" fg="#fff5e0" size={92} /> : null}
+    <WaveWall p={[0, 0, -24]} h={h} w={14} k={rise} />
+    <WaveWall p={[-5, 0, -18]} h={h * 0.62} w={8} k={rise} crest="#8d4415" />
+    <StreetLamp p={[-4.4, 0, -1]} h={5.4} />
+    <StreetLamp p={[4.6, 0, -11]} h={5.6} flip />
+    <Hydrant p={[4.2, 0, 2.2]} />
+    <Barrel p={[-4.6, 0, 1.2]} s={0.9} />
+    <Glow p={[0, h * 0.9, -23]} r={8} color="rgba(255,180,110,.35)" o={0.5 * rise} />
+    <Person p={[-1.2, 0, kidZ]} h={2.1} look={KID} f={f} pose={{ mood: t < 3.6 ? "worry" : whoa > 0.5 ? "shock" : "worry", arms: whoa > 0.6 ? "head" : t > 5.2 ? "point" : "down", squash: kidSquash, lookX: -0.3, flip: true }} />
+    {sig > 0 ? <Sign p={[3.4, 7.8, -21]} s={[4.2, 1.25 * sig]} text="56 KM/H" bg="#b02020" fg="#fff5e0" size={92} /> : null}
     <Dust t={t * 0.5} n={10} area={[9, 5, 10]} color="rgba(200,220,235,.5)" fall />
   </>);
 };
@@ -253,28 +253,25 @@ const S2: React.FC<Ctx> = ({ t, f }) => {
   const g1 = seg(t, 16.87, 17.6), g2 = seg(t, 20.86, 21.5), g3 = seg(t, 22.23, 23.0);
   const shell = seg(t, 10.63, 11.6);
   return (<>
-    <Cam t={t} keys={[{ t: 9.1, pos: [22, 1.4, 26], look: [0, 3.5, 0], fov: 64 },
-      { t: 15, pos: [19, 12, 25], look: [0, 11, 0], fov: 60 },
-      { t: 20, pos: [21, 17, 27], look: [0, 12, 0], fov: 62 },
-      { t: 25.2, pos: [24, 12, 31], look: [0, 9, 0], fov: 58 }]} />
+    <Cam t={t} keys={[{ t: 9.1, pos: [30, 3, 44], look: [0, 6, -8], fov: 62 },
+      { t: 15, pos: [26, 17, 42], look: [0, 11, -8], fov: 60 },
+      { t: 20, pos: [28, 18, 44], look: [0, 12, -8], fov: 62 },
+      { t: 25.2, pos: [31, 15, 48], look: [0, 9, -8], fov: 58 }]} />
     <Lights warm="#dce8ff" />
     <Cobbles frost={0.7} />
-    <CanvasPlane p={[0, 22, -46]} s={[120, 46]} px={[512, 256]} draw={(c, W, H) => { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#9fb6d6"); g.addColorStop(1, "#d7e2ee"); c.fillStyle = g; c.fillRect(0, 0, W, H); c.fillStyle = "rgba(120,140,170,.5)"; for (let i = 0; i < 18; i++) { const x = i * 60, hh = 30 + ((i * 37) % 60); c.fillRect(x, H - hh, 46, hh); } }} />
+    <CanvasPlane p={[0, 24, -52]} s={[140, 52]} px={[512, 256]} draw={(c, W, H) => { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#8fa8cc"); g.addColorStop(1, "#d7e2ee"); c.fillStyle = g; c.fillRect(0, 0, W, H); c.fillStyle = "rgba(110,130,160,.55)"; for (let i = 0; i < 22; i++) { const x = i * 52, hh = 26 + ((i * 37) % 58); c.fillRect(x, H - hh, 40, hh); } }} />
     <Tank p={[0, 0, -14]} h={18} r={15} leak={shell * 0.9} />
-    {/* scale figure at the base */}
-    <Person p={[-17.5, 0, -5]} h={2.2} look={WORKER} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.35 }} />
-    <Shadow p={[-17.5, 0, -5]} r={0.7} />
-    {/* 50 FT vertical arrow */}
-    <Arrow3D p={[-21, 9.5, -14]} L={17} color="#e8dfc0" depth={0.4} />
-    <Sign p={[-24.4, 9.5, -14]} rot={[0, Math.PI / 2, 0]} s={[4.4, 1.1]} text="50 FT" bg="#f4ead6" fg="#20160c" size={92} />
-    <Arrow3D p={[0, 0.5, 2]} rot={[0, 0, Math.PI / 2]} L={30} color="#e8dfc0" depth={0.4} />
-    <Sign p={[0, 3.4, 1.4]} s={[5.2, 1.15]} text="90 FT" bg="#f4ead6" fg="#20160c" size={96} />
-    {/* cargo facts */}
-    {g1 > 0 ? <Sign p={[13, 16.4, -14]} s={[7.2, 1.5 * g1]} text="2.3 MILLION GAL" bg="#b02020" fg="#fff5e0" size={86} /> : null}
-    {g2 > 0 ? <><Sign p={[13, 13.6, -14]} s={[6.4, 1.4 * g2]} text="13,000 TON" bg="#20160c" fg="#ffd9a0" size={86} />
-      <group position={[10.5, 0, -2]}>{[0, 1, 2, 3].map((i) => <Barrel key={i} p={[i * 1.4, 0, 0]} s={1 + g2 * 0.05} />)}</group></> : null}
-    {g3 > 0 ? <><Extrude p={[17.5, 12.6, -14]} pts={[[0, 1.1], [0.5, 0.4], [0.5, -0.5], [0.9, -0.5], [0.9, -1.1], [-0.5, -1.1], [-0.5, -0.5], [-0.1, -0.5], [-0.1, 0.4], [0, 1.1]]} depth={0.7} color="#4a5a3a" />
-      <Sign p={[17.5, 15.4, -14]} s={[6.6, 1.3 * g3]} text="GUNPOWDER" bg="#3a4a2a" fg="#ffe9a0" size={80} /></> : null}
+    <Person p={[-18, 0, -2]} h={2.2} look={WORKER} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.35 }} />
+    <Shadow p={[-18, 0, -2]} r={0.7} />
+    <Arrow3D p={[-20, 9.5, -14]} L={17} color="#e8dfc0" depth={0.9} />
+    <Sign p={[-17, 20.4, -14]} s={[8, 1.8]} text="50 FT" bg="#f4ead6" fg="#20160c" size={92} />
+    <Arrow3D p={[0, 0.5, 6]} rot={[0, 0, Math.PI / 2]} L={30} color="#e8dfc0" depth={0.4} />
+    <Sign p={[11, 4.2, 4]} s={[5.4, 1.2]} text="90 FT" bg="#f4ead6" fg="#20160c" size={96} />
+    {g1 > 0 ? <Sign p={[17, 15.6, -14]} s={[7.4, 1.5 * g1]} text="2.3 MILLION GAL" bg="#b02020" fg="#fff5e0" size={86} /> : null}
+    {g2 > 0 ? <><Sign p={[17, 12.6, -14]} s={[6.6, 1.4 * g2]} text="13,000 TON" bg="#20160c" fg="#ffd9a0" size={86} />
+      <group position={[11, 0, 1]}>{[0, 1, 2, 3].map((i) => <Barrel key={i} p={[i * 1.4, 0, 0]} s={1 + g2 * 0.05} />)}</group></> : null}
+    {g3 > 0 ? <><Extrude p={[17.5, 9.4, -14]} pts={[[0, 1.1], [0.5, 0.4], [0.5, -0.5], [0.9, -0.5], [0.9, -1.1], [-0.5, -1.1], [-0.5, -0.5], [-0.1, -0.5], [-0.1, 0.4], [0, 1.1]]} depth={0.7} color="#4a5a3a" />
+      <Sign p={[17.5, 6.6, -14]} s={[6.8, 1.3 * g3]} text="GUNPOWDER" bg="#3a4a2a" fg="#ffe9a0" size={80} /></> : null}
     <Dust t={t * 0.35} n={12} area={[16, 9, 14]} color="rgba(255,255,255,.45)" />
     <Shaft p={[-6, 12, -6]} s={[9, 22]} rot={[0, 0, 0.2]} o={0.16} />
   </>);
@@ -285,30 +282,26 @@ const S3: React.FC<Ctx> = ({ t, f }) => {
   const paint = seg(t, 31.06, 34.36);
   const hide = seg(t, 35.16, 35.9);
   const kidUp = seg(t, 27.81, 28.6);
-  const sl = seg(t, 0, 1, Easing.linear);
   return (<>
-    <Cam t={t} keys={[{ t: 25.2, pos: [-9, 1.5, 10.5], look: [-3, 2.4, -8], fov: 62 },
-      { t: 31, pos: [1, 1.7, 11.5], look: [1, 2.6, -8], fov: 60 },
-      { t: 36.6, pos: [9.5, 1.6, 10.5], look: [4, 3.2, -8], fov: 62 }]} />
+    <Cam t={t} keys={[{ t: 25.2, pos: [-13, 3.2, 26], look: [-4, 3.5, -6], fov: 58 },
+      { t: 31, pos: [0, 3.4, 28], look: [1.2, 3.6, -6], fov: 58 },
+      { t: 36.6, pos: [13, 3.2, 26], look: [5, 4, -6], fov: 58 }]} />
     <Lights warm="#e8d8c0" />
     <Cobbles frost={0.5} />
-    <Tank p={[0, 0, -12]} h={18} r={15} leak={1 - 0.85 * hide} paintK={paint} />
-    {/* dripping seam at the base, with a growing puddle */}
-    <Drips p={[-3.2, 0, -4.3]} t={t} n={3} period={1.15} drop={5.4} k={1} />
-    <CanvasPlane p={[-3.2, 0.055, -1.6]} s={[4.6, 5.4]} rot={[-Math.PI / 2, 0, 0]} px={[220, 260]} draw={(c, W, H) => { const g = c.createRadialGradient(W / 2, H * 0.42, 4, W / 2, H * 0.5, W * 0.5); g.addColorStop(0, "rgba(52,24,4,.95)"); g.addColorStop(1, "rgba(52,24,4,0)"); c.fillStyle = g; c.fillRect(0, 0, W, H); }} />
-    <Glow p={[-3.2, 5.6, -4.2]} r={1.2} color="rgba(255,220,150,.4)" o={0.5} />
-    {/* kid with the bucket */}
-    <Barrel p={[-4.6, 0, 0.4]} s={0.72} color="#7a5230" />
-    <Person p={[-5.3, 0, 1.5]} h={2.1} look={KID} f={f} pose={{ mood: kidUp > 0.2 ? "grin" : "smile", arms: kidUp > 0.2 ? "hold" : "down", lookX: 0.3 }} />
-    {/* painter on a ladder, rolling the tank brown */}
-    <group position={[5.6, 0, -3.4]}>
+    <Tank p={[0, 0, -14]} h={18} r={15} leak={1 - 0.85 * hide} paintK={paint} />
+    <Drips p={[-3.2, 0, 1.6]} t={t} n={3} period={1.15} drop={5.4} k={1} />
+    <CanvasPlane p={[-3.2, 0.055, 3.2]} s={[4.6, 5.4]} rot={[-Math.PI / 2, 0, 0]} px={[220, 260]} draw={(c, W, H) => { const g = c.createRadialGradient(W / 2, H * 0.42, 4, W / 2, H * 0.5, W * 0.5); g.addColorStop(0, "rgba(52,24,4,.95)"); g.addColorStop(1, "rgba(52,24,4,0)"); c.fillStyle = g; c.fillRect(0, 0, W, H); }} />
+    <Glow p={[-3.2, 5.6, 1.5]} r={1.2} color="rgba(255,220,150,.4)" o={0.5} />
+    <Barrel p={[-4.9, 0, 3.6]} s={0.72} color="#7a5230" />
+    <Person p={[-5.6, 0, 4.6]} h={2.1} look={KID} f={f} pose={{ mood: kidUp > 0.2 ? "grin" : "smile", arms: kidUp > 0.2 ? "hold" : "down", lookX: 0.3 }} />
+    <group position={[4.8, 0, 3.4]}>
       <Box p={[-0.5, 2.0, 0]} s={[0.14, 4.2, 0.14]} color="#8a6a3a" line={2} />
       <Box p={[0.5, 2.0, 0]} s={[0.14, 4.2, 0.14]} color="#8a6a3a" line={2} />
       {[0.7, 1.6, 2.5, 3.4].map((y) => <Box key={y} p={[0, y, 0]} s={[1.1, 0.1, 0.12]} color="#8a6a3a" line={1} />)}
     </group>
-    <Person p={[5.6, 2.6, -3.4]} h={2.1} look={PAINTER} f={f} shadow={false} pose={{ mood: "smile", arms: "up", armRK: paint < 1 ? 0.9 : 0.4, armR: [0.1 + sl * 0.05, 1.5], flip: true }} />
-    <Extrude p={[4.1 + paint * 1.4, 3.6, -3.9]} pts={[[0, 0.5], [0.28, 0.5], [0.28, -0.5], [0, -0.5]]} depth={0.3} color="#d8b24a" rot={[0, Math.PI / 2, 0]} />
-    {hide > 0 ? <Sign p={[0, 15.2, -12]} s={[7.4, 1.5 * hide]} text="KOI LEAK NAHI" bg="#5e3316" fg="#f4d9a0" size={78} /> : null}
+    <Person p={[4.8, 2.6, 3.4]} h={2.1} look={PAINTER} f={f} shadow={false} pose={{ mood: "smile", arms: "up", armRK: paint < 1 ? 0.9 : 0.4, armR: [0.1, 1.5], flip: true }} />
+    <Extrude p={[3.4 + paint * 1.4, 3.6, 2.9]} pts={[[0, 0.5], [0.28, 0.5], [0.28, -0.5], [0, -0.5]]} depth={0.3} color="#d8b24a" rot={[0, Math.PI / 2, 0]} />
+    {hide > 0 ? <Sign p={[0, 13.5, 2.2]} s={[7.4, 1.5 * hide]} text="KOI LEAK NAHI" bg="#5e3316" fg="#f4d9a0" size={78} /> : null}
   </>);
 };
 
@@ -320,37 +313,30 @@ const S4: React.FC<Ctx> = ({ t, f }) => {
   const shake = clamp((t - 47.05) / 0.25) * (t > 47.05 && t < 48.2 ? 1 : 0);
   const jit = Math.sin(t * 26) * 0.06 * shake;
   return (<>
-    <Cam t={t} keys={[{ t: 36.6, pos: [0, 6, 24], look: [0, 8.5, 0], fov: 60 },
-      { t: 43.4, pos: [0, 7.5, 18], look: [0, 8.5, 0], fov: 58 },
-      { t: 48.4, pos: [0, 8.5, 12], look: [0, 8.5, 0], fov: 56 }]} impacts={[[47.05, 0.05]]} />
+    <Cam t={t} keys={[{ t: 36.6, pos: [0, 7, 34], look: [0, 7, -4], fov: 58 },
+      { t: 43.4, pos: [0, 7, 27], look: [0, 7, -4], fov: 56 },
+      { t: 48.4, pos: [0, 7, 21], look: [0, 7, -4], fov: 54 }]} impacts={[[47.05, 0.05]]} />
     <Lights warm="#cfe0ff" />
     <Cobbles frost={0.6} />
     <group position={[jit, 0, 0]}>
-      <CanvasPlane p={[0, 9, -2]} s={[30, 18]} px={[900, 560]} frame="#5b6172" draw={(c, W, H) => {
-        c.fillStyle = "#98a0b2"; c.fillRect(0, 0, W, H);
-        // cold molasses already inside
+      <CanvasPlane p={[0, 7, -4]} s={[18, 11]} px={[900, 540]} frame="#5b6172" draw={(c, W, H) => {
+        c.fillStyle = "#7b8396"; c.fillRect(0, 0, W, H);
         const coldTop = H * 0.72;
         c.fillStyle = "#2a1405"; c.fillRect(0, coldTop, W, H - coldTop);
-        // warm shipment pouring in from the top-left pipe
-        c.fillStyle = "#6b3208"; c.fillRect(0, coldTop - fill * coldTop * 0.98, W * fill, H);
-        // interface shimmer
-        c.globalAlpha = 0.5; c.fillStyle = "#a4551a"; c.fillRect(0, coldTop - fill * coldTop * 0.98 - 6, W * fill, 12); c.globalAlpha = 1;
-        // fermentation bubbles
-        for (let i = 0; i < 40; i++) { const u = ((t * 0.22 + i * 0.137) % 1); const x = ((i * 137) % 100) / 100 * W, y = H * 0.97 - u * (H * 0.95 - coldTop * (1 - fill)); c.globalAlpha = 0.35 * ferm; c.fillStyle = "#e8c07a"; c.beginPath(); c.arc(x, y, 4 + (i % 4) * 2.5, 0, 7); c.fill(); }
+        c.fillStyle = "#6b3208"; c.fillRect(0, coldTop - fill * coldTop * 0.55, W * fill, H);
+        c.globalAlpha = 0.6; c.fillStyle = "#a4551a"; c.fillRect(0, coldTop - fill * coldTop * 0.55 - 7, W * fill, 14); c.globalAlpha = 1;
+        for (let i = 0; i < 40; i++) { const u = ((t * 0.22 + i * 0.137) % 1); const x = ((i * 137) % 100) / 100 * W, y = H * 0.97 - u * (H * 0.95 - coldTop * (1 - fill)); c.globalAlpha = 0.55 * ferm; c.fillStyle = "#f0cd8a"; c.beginPath(); c.arc(x, y, 6 + (i % 4) * 3.5, 0, 7); c.fill(); }
         c.globalAlpha = 1;
-        // inner wall + rivets
-        c.strokeStyle = "#5a6070"; c.lineWidth = 14; c.strokeRect(7, 7, W - 14, H - 14);
-        for (let i = 0; i < 11; i++) { c.fillStyle = "#c3c9d6"; c.beginPath(); c.arc(20 + i * (W - 40) / 10, 22, 6, 0, 7); c.fill(); c.beginPath(); c.arc(20 + i * (W - 40) / 10, H - 22, 6, 0, 7); c.fill(); }
-        // bulge under pressure
-        if (press > 0) { c.globalAlpha = 0.8; c.strokeStyle = "#3a4150"; c.lineWidth = 8; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(W / 2 + s * 120, H * 0.1); c.quadraticCurveTo(W / 2 + s * (120 + 60 * press), H / 2, W / 2 + s * 120, H * 0.95); c.stroke(); } c.globalAlpha = 1; }
+        c.strokeStyle = "#4c5262"; c.lineWidth = 16; c.strokeRect(8, 8, W - 16, H - 16);
+        for (let i = 0; i < 11; i++) { c.fillStyle = "#c3c9d6"; c.beginPath(); c.arc(24 + i * (W - 48) / 10, 24, 6, 0, 7); c.fill(); c.beginPath(); c.arc(24 + i * (W - 48) / 10, H - 24, 6, 0, 7); c.fill(); }
+        if (press > 0) { c.globalAlpha = 0.8; c.strokeStyle = "#2b3140"; c.lineWidth = 8; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(W / 2 + s * 120, H * 0.1); c.quadraticCurveTo(W / 2 + s * (120 + 60 * press), H / 2, W / 2 + s * 120, H * 0.95); c.stroke(); } c.globalAlpha = 1; }
       }} />
-      {/* thermometer rising with the heat */}
-      <group position={[15.6, 0, -1]}>
+      <group position={[5.2, 0, -3.4]}>
         <Box p={[0, 6, 0]} s={[0.7, 12, 0.14]} color="#f4f0e6" line={3} />
         <Box p={[0, lerp(1.2, 10.4, Math.max(fill, press)), 0.1]} s={[0.34, lerp(2.4, 20, Math.max(fill, press)), 0.1]} color="#e0453a" />
-        <Sign p={[0, 13.2, 0]} s={[3.6, 1.0]} text="PRESSURE" bg="#f4f0e6" fg="#20160c" size={78} />
+        <Sign p={[0, 12.4, 0]} s={[3.6, 1.0]} text="PRESSURE" bg="#f4f0e6" fg="#20160c" size={78} />
       </group>
-      <Sign p={[0, 18.4, -2]} s={[9, 1.5]} text="FERMENTATION" bg="#3a1e08" fg="#ffd9a0" size={92} />
+      <Sign p={[0, 14.2, -4]} s={[9, 1.5]} text="FERMENTATION" bg="#3a1e08" fg="#ffd9a0" size={92} />
     </group>
     <Dust t={t * 0.6} n={10} area={[12, 7, 6]} color="rgba(255,225,185,.5)" />
   </>);
@@ -363,56 +349,53 @@ const S5: React.FC<Ctx> = ({ t, f }) => {
   const wall = seg(t, 56.42, 59.1);
   const rivet = (i: number) => {
     const u = clamp(pop * 3.4 - i / 7);
-    return { x: (i % 2 ? 1 : -1) * (14 + u * 16), y: 9 + ((i * 37) % 40) / 10 - u * u * 7, z: -14 + 15 + u * 26, hide: u <= 0 };
+    return { x: (i % 2 ? 1 : -1) * (14 + u * 15), y: Math.max(0.6, 9 + ((i * 37) % 40) / 10 - u * u * 7), z: 1 + u * 24, hide: u <= 0 };
   };
   return (<>
-    <Cam t={t} keys={[{ t: 48.4, pos: [-16, 4, 20], look: [0, 7, -6], fov: 62 },
-      { t: 53.5, pos: [-9, 3.4, 26], look: [0, 6.5, -4], fov: 58 },
-      { t: 56.4, pos: [4, 3.2, 28], look: [0, 6, -2], fov: 62 },
-      { t: 59.3, pos: [10, 3.4, 30], look: [0, 6, 0], fov: 66 }]} impacts={[[50.9, 0.07], [54.1, 0.22], [56.5, 0.3]]} />
+    <Cam t={t} keys={[{ t: 48.4, pos: [-24, 6, 30], look: [0, 7, -8], fov: 60 },
+      { t: 53.5, pos: [-10, 5, 36], look: [0, 6, -6], fov: 58 },
+      { t: 56.4, pos: [6, 5, 38], look: [0, 6, -4], fov: 60 },
+      { t: 59.3, pos: [16, 5, 36], look: [0, 6, -2], fov: 64 }]} impacts={[[50.9, 0.07], [54.1, 0.22], [56.5, 0.3]]} />
     <Lights warm="#ffd9a8" />
     <Cobbles frost={0.4} />
-    <Tank p={[0, 0, -14]} h={18} r={15} crackK={tear} bulge={0.4 + 0.6 * tear} leak={0.6} t={t} />
-    {Array.from({ length: 14 }, (_, i) => { const r = rivet(i); return r.hide ? null : <group key={i}><Ball p={[r.x, r.y, r.z]} r={0.34} color="#c3c9d6" ink={0.05} /></group>; })}
-    <CanvasPlane p={[0, 12.6, 3.4]} s={[4.2, 4.2]} px={[300, 300]} face draw={(c, W, H) => {
+    <Tank p={[0, 0, -14]} h={18} r={15} crackK={tear} bulge={0.4 + 0.6 * tear} leak={0.6} />
+    {Array.from({ length: 14 }, (_, i) => { const r = rivet(i); return r.hide ? null : <Ball key={i} p={[r.x, r.y, r.z]} r={0.55} color="#c3c9d6" ink={0.05} />; })}
+    <CanvasPlane p={[11, 13.5, 8]} s={[4.2, 4.2]} px={[300, 300]} face draw={(c, W, H) => {
       c.fillStyle = "#f4f0e6"; c.beginPath(); c.arc(W / 2, H / 2, W / 2 - 6, 0, 7); c.fill(); c.strokeStyle = "#0b0d1a"; c.lineWidth = 12; c.stroke();
       c.fillStyle = "#b02020"; c.font = "900 62px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("12:30", W / 2, H * 0.34);
       c.save(); c.translate(W / 2, H / 2); c.strokeStyle = "#0b0d1a"; c.lineCap = "round";
       c.lineWidth = 12; c.beginPath(); c.moveTo(0, 0); c.lineTo(0, -70); c.stroke();
       c.beginPath(); c.moveTo(0, 0); c.lineTo(-62, 34); c.stroke(); c.restore();
     }} />
-    {wall > 0 ? <WaveWall p={[0, 0, -4 + wall * 20]} h={12 + wall * 2} w={16} k={wall} /> : null}
-    <Glow p={[0, 4, -6]} r={10} color="rgba(255,190,120,.5)" o={0.6 * tear} />
+    {wall > 0 ? <WaveWall p={[0, 0, -2 + wall * 12]} h={11 + wall * 2} w={16} k={wall} /> : null}
+    <Glow p={[0, 4, -2]} r={10} color="rgba(255,190,120,.5)" o={0.6 * tear} />
     <Dust t={t * 1.4} n={18} area={[14, 9, 12]} color="rgba(255,235,200,.6)" fall />
   </>);
 };
 
 /* ================= SCENE 6 — the wave takes the street (59.28-68.10) ================= */
 const S6: React.FC<Ctx> = ({ t, f }) => {
-  const waveX = lerp(-26, 24, seg(t, 59.28, 68.1, Easing.inOut(Easing.linear)));
+  const waveX = lerp(-22, 16, seg(t, 59.28, 68.1, Easing.inOut(Easing.linear)));
   const slide = seg(t, 62.94, 64.2);
   const tip = seg(t, 66.09, 67.4);
   return (<>
-    <Cam t={t} keys={[{ t: 59.3, pos: [-14, 2.4, 15], look: [-12, 5, -6], fov: 62 },
-      { t: 63, pos: [-2, 2.6, 16], look: [2, 5.5, -6], fov: 60 },
-      { t: 68.1, pos: [12, 2.6, 15], look: [18, 5, -6], fov: 64 }]} impacts={[[62.9, 0.12], [66.1, 0.1]]} />
+    <Cam t={t} keys={[{ t: 59.3, pos: [-3, 3.4, 18], look: [-8, 5, -6], fov: 62 },
+      { t: 63, pos: [0, 3.6, 19], look: [2, 5, -6], fov: 60 },
+      { t: 68.1, pos: [3, 3.6, 18], look: [10, 5, -6], fov: 64 }]} impacts={[[62.9, 0.12], [66.1, 0.1]]} />
     <Lights warm="#ffcf9a" />
     <Cobbles frost={0.25} />
-    <Row side={-1} z0={2} n={4} h={14} seed={3} /><Row side={1} z0={2} n={4} h={16} seed={8} />
+    <Row side={-1} z0={2} n={4} h={14} seed={3} />
     <El z={-12} />
-    {/* firehouse shoved off its foundation */}
-    <group position={[6 + slide * 2.6, 0, -6]} rotation={[0, 0, slide * 0.06]}>
+    <group position={[6.5 + slide * 2.6, 0, -9]} rotation={[0, 0, slide * 0.06]}>
       <Building p={[0, 0, 0]} s={[8, 9, 7]} color="#a33a2e" face="+z" seed={4} lit={0.3} trim="#2a2030" />
       <Box p={[0, 9.6, 1.2]} s={[8.6, 0.5, 3]} color="#2a2030" line={3} />
       <Sign p={[0, 7.4, 3.6]} s={[4.6, 1.0]} text="FIRE HOUSE" bg="#f4ead6" fg="#b02020" size={80} />
       <Drips p={[0, 0, 3.4]} t={t} n={2} period={0.9} drop={4} color="#7a3a10" />
     </group>
-    {/* streetcar tipping on the elevated line */}
-    <Tram p={[16, 8.1, -12]} rot={-tip * 0.34} yaw={-0.12} />
-    {/* the wave, lateral travel across the frame */}
-    <WaveWall p={[waveX, 0, -4]} h={11.5} w={13} k={1} />
-    <WaveWall p={[waveX - 12, 0, 1]} h={7.5} w={10} k={0.8} crest="#8d4415" />
-    <Glow p={[waveX, 6, -2]} r={8} color="rgba(255,180,110,.35)" o={0.45} />
+    <Tram p={[14, 10.5, -12]} rot={-tip * 0.34} yaw={-0.12} />
+    <WaveWall p={[waveX, 0, -6]} h={11.5} w={12} k={1} />
+    <WaveWall p={[waveX - 12, 0, -1]} h={7.5} w={9} k={0.8} crest="#8d4415" />
+    <Glow p={[waveX, 6, -4]} r={8} color="rgba(255,180,110,.35)" o={0.45} />
     <Dust t={t * 1.1} n={14} area={[16, 7, 10]} color="rgba(255,228,180,.55)" fall />
   </>);
 };
@@ -423,22 +406,20 @@ const S7: React.FC<Ctx> = ({ t, f }) => {
   const card1 = seg(t, 76.79, 77.3), card2 = seg(t, 78.69, 79.2);
   const lean = seg(t, 68.19, 69.4);
   return (<>
-    <Cam t={t} keys={[{ t: 68.1, pos: [0, 11, 13], look: [0, 0.4, 0], fov: 58 },
-      { t: 74, pos: [0.6, 7.5, 11], look: [0.4, 0.6, 0], fov: 56 },
-      { t: 80, pos: [1.2, 5.2, 9.6], look: [0.6, 0.8, 0], fov: 54 }]} />
+    <Cam t={t} keys={[{ t: 68.1, pos: [0, 9.5, 15], look: [0, 1, 0], fov: 56 },
+      { t: 74, pos: [0.5, 7, 12], look: [0.4, 1, 0], fov: 54 },
+      { t: 80, pos: [1.2, 5.6, 10.5], look: [0.6, 1, 0], fov: 52 }]} />
     <Lights warm={cold > 0.5 ? "#cfe0ff" : "#e8d0a8"} />
     <Cobbles frost={0.8} />
     <Row side={-1} z0={-2} n={3} h={13} seed={6} /><Row side={1} z0={-2} n={3} h={12} seed={9} />
-    <Syrup s={[30, 34]} t={t} thick={lerp(0.7, 1, cold)} />
-    {/* stuck worker: waist deep, arm up */}
+    <Syrup s={[70, 70]} t={t} thick={lerp(0.7, 1, cold)} />
     <Person p={[-0.6, 0, 0]} h={2.4} look={WORKER} f={f} pose={{ mood: "worry", arms: lean > 0.3 ? "up" : "hold", hunch: 0.3, nerv: 0.7, sweat: 0.5 }} />
-    <CanvasPlane p={[-0.6, 0.42, 0.55]} s={[3.2, 1.0]} px={[256, 90]} draw={(c, W, H) => { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "rgba(58,26,5,0)"); g.addColorStop(0.35, "rgba(46,20,3,.97)"); g.addColorStop(1, "rgba(34,14,2,1)"); c.fillStyle = g; c.fillRect(0, 0, W, H); c.globalAlpha = 0.5; c.fillStyle = "#a4551a"; c.fillRect(0, 0, W, 6); }} />
-    {/* rescuer hauling back on a rope */}
-    <Person p={[3.4, 0, 1.2]} h={2.4} look={RESCUER} f={f} pose={{ mood: "angry", arms: "point", armR: [-0.2, 1.15] }} />
-    <Extrude p={[1.5, 1.5, 0.7]} pts={[[0, 0.08], [3.2, 0.24], [3.2, 0.0], [0, -0.16]]} depth={0.06} color="#c9a06a" rot={[0, 0, 0.12]} line={2} />
+    <CanvasPlane p={[-0.6, 0.42, 0.55]} s={[4.4, 1.4]} px={[256, 90]} draw={(c, W, H) => { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "rgba(58,26,5,0)"); g.addColorStop(0.35, "rgba(46,20,3,.97)"); g.addColorStop(1, "rgba(34,14,2,1)"); c.fillStyle = g; c.fillRect(0, 0, W, H); c.globalAlpha = 0.5; c.fillStyle = "#a4551a"; c.fillRect(0, 0, W, 6); }} />
+    <Person p={[3.2, 0, 1.4]} h={2.4} look={RESCUER} f={f} pose={{ mood: "angry", arms: "point", armR: [-0.2, 1.15] }} />
+    <Extrude p={[1.4, 1.5, 0.7]} pts={[[0, 0.08], [3.2, 0.24], [3.2, 0.0], [0, -0.16]]} depth={0.06} color="#c9a06a" rot={[0, 0, 0.12]} line={2} />
     <Drips p={[-0.6, 0, 0.8]} t={t} n={2} period={1.6} drop={1.2} color="#3f1f08" k={0.6} />
-    {card1 > 0 ? <Paper p={[-7.2, 8.6, -3]} s={[7.4, 5]} rot={[0, 0.5, 0.03]} head="BOSTON POST" big="21 DEAD" sub="150 INJURED" /> : null}
-    {card2 > 0 ? <Paper p={[7.4, 8.8, -3]} s={[7.4, 5]} rot={[0, -0.5, -0.03]} head="NORTH END" big="21 LOG" sub="DEDH SAU ZAKHMI" /> : null}
+    {card1 > 0 ? <Paper p={[-3.2, 6.4, 2]} s={[5, 3.2]} rot={[0, 0.28, 0.03]} head="BOSTON POST" big="21 DEAD" sub="150 INJURED" /> : null}
+    {card2 > 0 ? <Paper p={[3.2, 6.6, 2]} s={[5, 3.2]} rot={[0, -0.28, -0.03]} head="NORTH END" big="21 LOG" sub="DEDH SAU ZAKHMI" /> : null}
     <Dust t={t * 0.4} n={12} area={[10, 6, 8]} color={cold > 0.5 ? "rgba(210,230,255,.6)" : "rgba(255,230,190,.5)"} fall />
   </>);
 };
@@ -449,25 +430,22 @@ const S8: React.FC<Ctx> = ({ t, f }) => {
   const glass = seg(t, 85.63, 88.2);
   const notest = seg(t, 90.26, 91.1);
   return (<>
-    <Cam t={t} keys={[{ t: 80, pos: [-8, 10.5, 8], look: [-5, 0.7, 0], fov: 56 },
-      { t: 86, pos: [0.5, 11.5, 8], look: [0, 0.7, 0], fov: 54 },
-      { t: 92.4, pos: [8.5, 10.2, 8], look: [5, 0.8, 0], fov: 58 }]} />
+    <Cam t={t} keys={[{ t: 80, pos: [-7, 16, 16], look: [-4, 0.6, 0], fov: 58 },
+      { t: 86, pos: [0, 17, 16], look: [0, 0.6, 0], fov: 56 },
+      { t: 92.4, pos: [7, 16, 16], look: [4, 0.6, 0], fov: 58 }]} />
     <Lights warm="#e9eefb" />
     <Box p={[0, -0.1, 0]} s={[42, 0.2, 22]} color="#5a4630" line={2} />
-    {/* the boss who "signed off" — deadpan, then angry */}
     <Person p={[0, 0, -7.5]} h={2.8} look={BOSS} f={f} pose={{ mood: glass > 0.3 && notest < 0.4 ? "angry" : "deadpan", arms: "chest" }} />
-    {/* thick vs thin steel plate */}
-    <group position={[-7, 0, 1.5]}>
+    <group position={[-3.4, 0, 1.5]}>
       <Box p={[0, 0.55 + plate * 0.5, 0]} s={[5, 1.1, 3]} color="#b9c0cf" />
-      <Sign p={[0, 0.05, 2.4]} s={[4.6, 0.8]} text="JO CHAHIYE THA" bg="#eef4ff" fg="#123" size={64} />
+      <Sign p={[0, 0.02, 2.4]} rot={[-Math.PI / 2, 0, 0]} s={[4.6, 0.8]} text="JO CHAHIYE THA" bg="#eef4ff" fg="#123" size={64} />
     </group>
-    <group position={[0, 0, 1.8]}>
+    <group position={[1.5, 0, 1.8]}>
       <Box p={[0, 0.28, 0]} s={[5, 0.56, 3]} color="#98a0b2" />
-      <Sign p={[0, 0.02, 2.4]} s={[4.6, 0.8]} text="JO THA" bg="#ffe6e6" fg="#b02020" size={64} />
+      <Sign p={[0, 0.02, 2.4]} rot={[-Math.PI / 2, 0, 0]} s={[4.6, 0.8]} text="JO THA" bg="#ffe6e6" fg="#b02020" size={64} />
       {plate > 0 ? <Sign p={[0, 2.4, 0]} s={[5.4, 1.1 * plate]} text="AADHA!" bg="#b02020" fg="#fff5e0" size={86} /> : null}
     </group>
-    {/* glass pane = brittle cold steel */}
-    <CanvasPlane p={[7.4, 1.9, 1.6]} s={[6, 3.6]} px={[420, 260]} frame="#7c88a0" draw={(c, W, H) => {
+    <CanvasPlane p={[6.2, 1.9, 1.6]} s={[5.4, 3.2]} px={[420, 260]} frame="#7c88a0" draw={(c, W, H) => {
       c.fillStyle = "rgba(190,225,255,.35)"; c.fillRect(0, 0, W, H);
       c.strokeStyle = "rgba(255,255,255,.75)"; c.lineWidth = 3; c.strokeRect(6, 6, W - 12, H - 12);
       c.strokeStyle = "#20160c"; c.lineWidth = 6; c.beginPath();
@@ -477,11 +455,8 @@ const S8: React.FC<Ctx> = ({ t, f }) => {
       c.stroke();
       if (glass > 0.4) { c.lineWidth = 4; c.beginPath(); c.moveTo(W * 0.5, H * 0.5); c.lineTo(W * 0.5 - 120 * glass, H * 0.5 + 90 * glass); c.moveTo(W * 0.5, H * 0.5); c.lineTo(W * 0.5 + 130 * glass, H * 0.5 + 80 * glass); c.stroke(); }
     }} />
-    <Sign p={[7.4, 0.02, 1.6]} s={[5.6, 0.85]} text="THAND MEIN KANCH" bg="#eef4ff" fg="#123" size={64} />
-    {/* the water test that never happened */}
-    {notest > 0 ? <group>
-      <Paper p={[0, 0.04, -4.6]} s={[9, 5.6]} head="TANK TEST" big="X" sub="KABHI NAHI HUA" />
-    </group> : null}
+    <Sign p={[6.2, 0.02, 1.6]} rot={[-Math.PI / 2, 0, 0]} s={[5.6, 0.85]} text="THAND MEIN KANCH" bg="#eef4ff" fg="#123" size={64} />
+    {notest > 0 ? <Paper p={[0, 0.04, -4.2]} s={[8, 5]} head="TANK TEST" big="X" sub="KABHI NAHI HUA" /> : null}
   </>);
 };
 
@@ -494,34 +469,39 @@ const S9: React.FC<Ctx> = ({ t, f }) => {
   const sniff = seg(t, 100.9, 103.5);
   const title = seg(t, 102.6, 104.2);
   return (<>
-    <Cam t={t} keys={[{ t: 92.4, pos: [-6, 4, 13], look: [0, 3.2, -2], fov: 62 },
-      { t: 99, pos: [0, 3.6, 12], look: [0, 3.4, -2], fov: 58 },
-      { t: 106, pos: [0, 6.4, 20], look: [0, 4.4, -2], fov: 54 }]} />
+    <Cam t={t} keys={[{ t: 92.4, pos: [-6, 4, 14], look: [0, 3.2, -2], fov: 62 },
+      { t: 99, pos: [0, 3.8, 13], look: [0, 3.4, -2], fov: 58 },
+      { t: 106, pos: [0, 6.6, 21], look: [0, 4.4, -2], fov: 54 }]} />
     <Lights warm={now > 0.4 ? "#ffe3ae" : "#d8dcea"} />
     <Cobbles frost={lerp(0.6, 0, now)} />
+    <CanvasPlane p={[0, 18, -44]} s={[110, 44]} px={[512, 256]} draw={(c, W, H) => {
+      const g = c.createLinearGradient(0, 0, 0, H);
+      g.addColorStop(0, now > 0.4 ? "#ffd9a0" : "#8fa8cc");
+      g.addColorStop(0.55, now > 0.4 ? "#ffb877" : "#c3d4e6");
+      g.addColorStop(1, now > 0.4 ? "#ff9a5a" : "#d7e2ee");
+      c.fillStyle = g; c.fillRect(0, 0, W, H);
+      
+    }} />
     <Row side={-1} z0={0} n={3} h={14} seed={2} /><Row side={1} z0={0} n={3} h={13} seed={7} />
-    <El z={-14} />
+    <El z={-24} />
     {blame > 0 && now < 0.5 ? <Paper p={[-6.4, 6.4, -4]} s={[9, 5.8]} rot={[0, 0.4, 0.02]} head="THE BOSTON POST" big="ANARCHISTS?" sub="BOMB KA ILAZAM" /> : null}
     {verdict > 0 && now < 0.6 ? <Sign p={[6, 6.4, -4]} s={[8, 3.2 * verdict]} rot={[0, -0.35, -0.05]} text={"COMPANY\nLAAPARWAAHI"} bg="#f4ead6" fg="#b02020" size={110} /> : null}
     {money > 0 && now < 0.7 ? <Sign p={[0, 11.4, -8]} s={[9, 1.7 * money]} text="$600,000 +" bg="#20160c" fg="#ffd9a0" size={100} /> : null}
-    {/* modern-day: same street, warm summer, one sniffer */}
     <Person p={[-1.2, 0, 2.4]} h={2.3} look={KID} f={f} pose={{ mood: sniff > 0.3 ? "smile" : "deadpan", arms: "down", lookX: -0.6, hunch: 0.1 }} />
     <group position={[1.6, 0, 3.2]}>
       <Box p={[0, 0.06, 0]} s={[2.4, 0.12, 1.6]} color="#4c5262" line={2} />
       {[0, 1, 2, 3].map((i) => <Box key={i} p={[-0.7 + i * 0.45, 0.14, 0]} s={[0.34, 0.06, 1.4]} color="#6d7486" line={1} />)}
     </group>
-    {/* wavy smell lines out of the grate */}
     {sniff > 0 ? <CanvasPlane p={[1.6, 2.2, 3.2]} s={[3.6, 4.4]} px={[256, 300]} additive face draw={(c, W, H) => {
       c.clearRect(0, 0, W, H); c.globalAlpha = 0.55; c.strokeStyle = "rgba(255,200,130,.9)";
       for (let i = 0; i < 4; i++) { c.lineWidth = 4 + i; c.beginPath(); const ph = t * 1.6 + i; for (let y = H; y > 0; y -= 10) { const x = W / 2 + Math.sin(y * 0.035 + ph) * (26 + i * 6); y === H ? c.moveTo(x, y) : c.lineTo(x, y); } c.stroke(); } c.globalAlpha = 1;
     }} /> : null}
     {title > 0 ? <group>
-      <Sign p={[0, 14.4, -6]} s={[12, 2.1 * title]} text="AAJ BHI" bg="#20160c" fg="#ffd9a0" size={130} />
-      <Sign p={[0, 11.9, -6]} s={[13.4, 1.6 * title]} text="GUR KI KHUSHBOO" bg="#f4ead6" fg="#b02020" size={92} />
+      <Sign p={[0, 12.2, -6]} s={[11, 1.9 * title]} text="AAJ BHI" bg="#20160c" fg="#ffd9a0" size={130} />
+      <Sign p={[0, 10.0, -6]} s={[12.4, 1.5 * title]} text="GUR KI KHUSHBOO" bg="#f4ead6" fg="#b02020" size={92} />
     </group> : null}
     <Glow p={[-3.6, 6, -4]} r={5} color="rgba(255,225,160,.5)" o={0.35 * now} />
     <Dust t={t * 0.5} n={12} area={[10, 6, 8]} color={now > 0.4 ? "rgba(255,232,180,.55)" : "rgba(215,228,245,.5)"} fall />
-    <Stars p={[0, 16, -40]} s={[90, 34]} t={t} top="#0d1330" bottom="#2b3a5c" n={70} />
   </>);
 };
 
