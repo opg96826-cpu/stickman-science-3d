@@ -1,0 +1,94 @@
+name: Render Matrix
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: 'Composition ID (e.g., Molasses)'
+        required: true
+        type: string
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+        fail-fast: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: engine/package-lock.json
+      - name: Install
+        run: cd engine && npm ci
+      - name: Render shard
+        env:
+          COMP: ${{ github.event.inputs.composition }}
+          SHARD: ${{ matrix.shard }}
+        run: |
+          cd engine
+          TOTAL=3181
+          PER=$(( (TOTAL + 19) / 20 ))
+          START=$(( SHARD * PER ))
+          END=$(( (SHARD + 1) * PER - 1 ))
+          if [ $END -ge $TOTAL ]; then END=$((TOTAL - 1)); fi
+          if [ $START -gt $END ]; then exit 0; fi
+          echo "Shard $SHARD: frames $START-$END"
+          npx remotion render $COMP out/shard-$SHARD.mp4 \
+            --frames=$START-$END \
+            --gl=angle \
+            --concurrency=2 \
+            --log=info \
+            --overwrite
+      - name: Upload shard
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: engine/out/shard-${{ matrix.shard }}.mp4
+          retention-days: 3
+
+  stitch:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Download shards
+        uses: actions/download-artifact@v4
+        with:
+          path: shards
+      - name: Stitch
+        env:
+          COMP: ${{ github.event.inputs.composition }}
+        run: |
+          mkdir -p concat
+          for i in {0..19}; do
+            if [ -f "shards/shard-$i/shard-$i.mp4" ]; then
+              echo "file 'shards/shard-$i/shard-$i.mp4'" >> concat/list.txt
+            fi
+          done
+          ffmpeg -y -v error -f concat -safe 0 -i concat/list.txt -c copy engine/out/final-$COMP.mp4
+      - name: Mux audio
+        env:
+          COMP: ${{ github.event.inputs.composition }}
+        run: |
+          ffmpeg -y -v error \
+            -i engine/out/final-$COMP.mp4 \
+            -i engine/public/${COMP,,}-voice.wav \
+            -c:v copy -c:a aac -b:a 192k \
+            -map 0:v -map 1:a \
+            -shortest \
+            engine/out/${COMP}.mp4
+      - name: Upload final
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-video-output
+          path: engine/out/${{ github.event.inputs.composition }}.mp4
+          retention-days: 30
